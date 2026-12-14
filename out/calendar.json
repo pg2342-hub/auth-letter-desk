@@ -1,188 +1,196 @@
 {
  "as_of": "2026-12-14",
  "held": {
-  "L03": [
-   [
-    "units",
-    "97156: no approved amount"
-   ]
-  ],
   "L04": [
    [
-    "member",
-    "No member ID found"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cAuthorization # PA69591115\u201d"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cService Dates: 12/03/2026 - 06/07/2027\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cServicing Provider: Northbrook Behavioral Partners (NPI 1798\u201d"
    ],
    [
-    "units",
-    "97156: no approved amount"
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol 2,080 1,560 Mo\u201d"
    ],
    [
-    "npi",
-    "No provider NPI found"
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance 208 0 Deni\u201d"
    ]
   ],
   "L05": [
    [
     "member",
-    "No member ID found"
+    "Member ID HPX861847559 is not on the practice roster"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cAuthorization #: PA75582954\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cService Dates 01/16/2027 - 07/16/2027\u201d"
    ],
    [
-    "npi",
-    "No provider NPI found"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cMember ID HPX861847559\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cServicing Provider: Northbrook Behavioral Partners (NPI 1798\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol 1,248 1,248 Ap\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance 104 104 Ap\u201d"
    ]
   ],
   "L07": [
    [
-    "member",
-    "No member ID found"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cAuthorization #: PA37161643\u201d"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cService Dates 12/28/2026 - 06/27/2027\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cMember ID: HPX946349315\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cServicing Provider Northbrook Behavioral Partners (NPI 17987\u201d"
    ],
    [
-    "npi",
-    "No provider NPI found"
-   ]
-  ],
-  "L09": [
-   [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol 1,872 1,872 (4\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance 104 104 (2\u201d"
    ]
   ],
   "L10": [
    [
     "member",
-    "No member ID found"
+    "Member ID K1596631 is not on the practice roster"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cauthorization number is LF-2027-669275\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cThe approval starts on December 24, 2026 and ends on June 23\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cMember ID: K1596631\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cProvider: Grace Holm, NPI 1531099951\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201cWe approved 20 hours per week of adaptive behavior treatment\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c2 hours per week of adaptive behavior treatment with protoco\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c1 hour per week of family adaptive behavior treatment guidan\u201d"
    ],
    [
     "npi",
-    "No provider NPI found"
-   ]
-  ],
-  "L11": [
-   [
-    "dates",
-    "No authorization period found"
-   ],
-   [
-    "units",
-    "97156: no approved amount"
-   ]
-  ],
-  "L12": [
-   [
-    "dates",
-    "No authorization period found"
-   ],
-   [
-    "lines",
-    "An approval with no approved service"
-   ]
-  ],
-  "L13": [
-   [
-    "dates",
-    "No authorization period found"
-   ],
-   [
-    "units",
-    "97156: no approved amount"
+    "Provider NPI 1531099951 fails the NPI check digit"
    ]
   ],
   "L17": [
    [
-    "member",
-    "No member ID found"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cRE: Authorization KMB-A5616454\u201d"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cSubscriber ID KMB3256149051\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cNPI 1275110983\u201d"
    ],
    [
-    "npi",
-    "No provider NPI found"
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol 120 120 AUTHOR\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance 8 8 AUTHOR\u201d"
    ]
   ],
   "L21": [
    [
-    "member",
-    "No member ID found"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cRE: Authorization KMB A0344989\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cAuthorized period: 30-Dec-2026 through 29-Jun-2027.\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cSubscriber ID: KMB5931513613\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol 120 120 AUTHOR\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance 8 8 AUTHOR\u201d"
    ],
    [
     "npi",
-    "No provider NPI found"
-   ]
-  ],
-  "L23": [
-   [
-    "auth",
-    "An approval with no authorization number"
-   ],
-   [
-    "dates",
-    "No authorization period found"
-   ],
-   [
-    "npi",
-    "No provider NPI found"
+    "Provider NPI 1151016966 fails the NPI check digit"
    ]
   ],
   "L24": [
@@ -191,140 +199,190 @@
     "No member ID found"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cEFF 12/08/26 EXP 06/07/27\u201d"
    ],
    [
-    "npi",
-    "No provider NPI found"
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cSVC NPI 1798727644\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 HM 433 MONTH AP\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155-HO 35 MONTH AP\u201d"
    ]
   ],
   "L26": [
    [
-    "member",
-    "No member ID found"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cAUTH # 2796229994\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cEFF 01/29/27 EXP 07/29/27\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cMBR ID 71119762337\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153-HM 520 MONTH AP\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155-HO 52 MONTH AP\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156-HO 0 MONTH DN\u201d"
    ],
    [
     "npi",
     "No provider NPI found"
-   ]
-  ],
-  "L27": [
-   [
-    "member",
-    "No member ID found"
    ]
   ],
   "L30": [
    [
-    "member",
-    "No member ID found"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cAuthorization number RC-A6425568\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201capproved from 12-27-2026 to 06-26-2027\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cID: R41144624\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cNPI 1598727644\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol: 80 units per \u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance: 4 units p\u201d"
    ],
    [
     "npi",
-    "No provider NPI found"
+    "Provider NPI 1598727644 fails the NPI check digit"
    ]
   ],
   "L34": [
    [
-    "member",
-    "No member ID found"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cAuthorization number RCA2014974\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cfrom 12/23/2026 to 06/22/2027\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cID: R22650415\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201cNPI 1798727444\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 Adaptive behavior treatment by protocol: 60 units per \u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 Adaptive behavior treatment with protocol modification\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 Family adaptive behavior treatment guidance: 4 units p\u201d"
    ],
    [
     "npi",
-    "No provider NPI found"
+    "Provider NPI 1798727444 fails the NPI check digit"
    ]
   ],
   "L35": [
    [
-    "member",
-    "No member ID found"
+    "confidence",
+    "The reader marked its own answer low confidence"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cApproval number UT789175\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cvalid for 180 days beginning 12/10/2026\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for member_id not found on the page: \u201cParticipant ID UT-291716-01\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 2,600 units total\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97155 not found on the page: \u201c97155 520 units total\u201d"
+   ],
+   [
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 104 units total\u201d"
    ],
    [
     "npi",
     "No provider NPI found"
-   ]
-  ],
-  "L36": [
-   [
-    "dates",
-    "No authorization period found"
    ]
   ],
   "L37": [
    [
-    "member",
-    "No member ID found"
+    "quote",
+    "Quoted text for auth_number not found on the page: \u201cApproval number UT778689\u201d"
    ],
    [
-    "auth",
-    "An approval with no authorization number"
+    "quote",
+    "Quoted text for dates not found on the page: \u201cis valid from 12/30/2026 through 06/27/2027\u201d"
    ],
    [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for provider_npi not found on the page: \u201c(NPI 1275110983)\u201d"
    ],
    [
-    "lines",
-    "An approval with no approved service"
+    "quote",
+    "Quoted text for 97153 not found on the page: \u201c97153 1,560 units total\u201d"
    ],
    [
-    "npi",
-    "No provider NPI found"
-   ]
-  ],
-  "L38": [
-   [
-    "dates",
-    "No authorization period found"
+    "quote",
+    "Quoted text for 97156 not found on the page: \u201c97156 104 units total\u201d"
    ]
   ]
  },
@@ -362,6 +420,19 @@
    "start": "2026-12-27"
   },
   {
+   "auth_number": "PA78763621",
+   "doc_id": "L03",
+   "end": "2027-08-02",
+   "kind": "approval",
+   "name": "Liam Abernathy",
+   "over_schedule": [],
+   "patient_id": "P103",
+   "payer": "Harbor Point Health Plan",
+   "reauth_due": "2027-07-12",
+   "site": "Yonkers",
+   "start": "2027-02-02"
+  },
+  {
    "auth_number": "PA18096961",
    "doc_id": "L06",
    "end": "2027-07-19",
@@ -381,7 +452,7 @@
    "start": "2027-01-19"
   },
   {
-   "auth_number": "PAS51192398",
+   "auth_number": "PA51192398",
    "doc_id": "L08",
    "end": "2027-07-27",
    "kind": "approval",
@@ -392,6 +463,70 @@
    "reauth_due": "2027-07-06",
    "site": "Queens",
    "start": "2027-01-27"
+  },
+  {
+   "auth_number": "LF-2027-557940",
+   "doc_id": "L09",
+   "end": "2027-07-30",
+   "kind": "approval",
+   "name": "Lucas Moreau",
+   "over_schedule": [],
+   "patient_id": "P109",
+   "payer": "Lantern Family Health",
+   "reauth_due": "2027-06-30",
+   "site": "Yonkers",
+   "start": "2027-01-30"
+  },
+  {
+   "auth_number": "LF-2027-880279",
+   "doc_id": "L11",
+   "end": "2027-07-24",
+   "kind": "approval",
+   "name": "Owen Mbeki",
+   "over_schedule": [
+    {
+     "approved_h_wk": 1.85,
+     "cpt": "97156",
+     "scheduled_h_wk": 2.0
+    }
+   ],
+   "patient_id": "P111",
+   "payer": "Lantern Family Health",
+   "reauth_due": "2027-06-24",
+   "site": "Queens",
+   "start": "2027-01-24"
+  },
+  {
+   "auth_number": "LF-2027-439064",
+   "doc_id": "L12",
+   "end": "2027-07-08",
+   "kind": "partial",
+   "name": "Leah Doyle",
+   "over_schedule": [
+    {
+     "approved_h_wk": 15.0,
+     "cpt": "97153",
+     "scheduled_h_wk": 20.0
+    }
+   ],
+   "patient_id": "P112",
+   "payer": "Lantern Family Health",
+   "reauth_due": "2027-06-08",
+   "site": "Yonkers",
+   "start": "2027-01-08"
+  },
+  {
+   "auth_number": "LF-2027-054041",
+   "doc_id": "L13",
+   "end": "2027-07-10",
+   "kind": "approval",
+   "name": "Caleb Ferreira",
+   "over_schedule": [],
+   "patient_id": "P113",
+   "payer": "Lantern Family Health",
+   "reauth_due": "2027-06-10",
+   "site": "Brooklyn",
+   "start": "2027-01-10"
   },
   {
    "doc_id": "L14",
@@ -493,6 +628,25 @@
    "start": "2026-12-06"
   },
   {
+   "auth_number": "0306367868",
+   "doc_id": "L23",
+   "end": "2027-06-19",
+   "kind": "partial",
+   "name": "Levi Achebe",
+   "over_schedule": [
+    {
+     "approved_h_wk": 24.98,
+     "cpt": "97153",
+     "scheduled_h_wk": 35.0
+    }
+   ],
+   "patient_id": "P123",
+   "payer": "Sentinel Behavioral Health",
+   "reauth_due": "2027-05-29",
+   "site": "Queens",
+   "start": "2026-12-20"
+  },
+  {
    "auth_number": "4463385097",
    "doc_id": "L25",
    "end": "2027-06-17",
@@ -504,6 +658,19 @@
    "reauth_due": "2027-05-27",
    "site": "Brooklyn",
    "start": "2026-12-18"
+  },
+  {
+   "auth_number": "0410386426",
+   "doc_id": "L27",
+   "end": "2027-07-23",
+   "kind": "approval",
+   "name": "Liam Tanaka",
+   "over_schedule": [],
+   "patient_id": "P127",
+   "payer": "Sentinel Behavioral Health",
+   "reauth_due": "2027-07-02",
+   "site": "Yonkers",
+   "start": "2027-01-23"
   },
   {
    "auth_number": "8738337061",
@@ -563,28 +730,44 @@
    "start": "2026-06-18"
   },
   {
+   "auth_number": "UT225332",
+   "doc_id": "L36",
+   "end": "2027-08-01",
+   "kind": "partial",
+   "name": "Leah Haddad",
+   "over_schedule": [
+    {
+     "approved_h_wk": 8.0,
+     "cpt": "97153",
+     "scheduled_h_wk": 12.0
+    }
+   ],
+   "patient_id": "P136",
+   "payer": "Union Trades Health Fund",
+   "reauth_due": "2027-07-18",
+   "site": "Yonkers",
+   "start": "2027-02-03"
+  },
+  {
+   "auth_number": "UT641640",
+   "doc_id": "L38",
+   "end": "2027-08-03",
+   "kind": "approval",
+   "name": "Nora Varga",
+   "over_schedule": [],
+   "patient_id": "P138",
+   "payer": "Union Trades Health Fund",
+   "reauth_due": "2027-07-20",
+   "site": "Queens",
+   "start": "2027-02-05"
+  },
+  {
    "auth_number": "UT728474",
    "doc_id": "L39",
    "end": "2027-08-04",
    "kind": "approval",
    "name": "Elijah Weiss",
-   "over_schedule": [
-    {
-     "approved_h_wk": 0.17,
-     "cpt": "97153",
-     "scheduled_h_wk": 18.0
-    },
-    {
-     "approved_h_wk": 0.05,
-     "cpt": "97155",
-     "scheduled_h_wk": 5.0
-    },
-    {
-     "approved_h_wk": 0.02,
-     "cpt": "97156",
-     "scheduled_h_wk": 2.0
-    }
-   ],
+   "over_schedule": [],
    "patient_id": "P139",
    "payer": "Union Trades Health Fund",
    "reauth_due": "2027-07-21",
@@ -599,19 +782,9 @@
    "name": "Ruby Achebe",
    "over_schedule": [
     {
-     "approved_h_wk": 0.08,
+     "approved_h_wk": 8.0,
      "cpt": "97153",
      "scheduled_h_wk": 12.0
-    },
-    {
-     "approved_h_wk": 0.05,
-     "cpt": "97155",
-     "scheduled_h_wk": 5.0
-    },
-    {
-     "approved_h_wk": 0.01,
-     "cpt": "97156",
-     "scheduled_h_wk": 1.0
     }
    ],
    "patient_id": "P140",
@@ -621,5 +794,5 @@
    "start": "2027-02-11"
   }
  ],
- "source": "baseline"
+ "source": "run1"
 }

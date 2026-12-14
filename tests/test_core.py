@@ -91,3 +91,8 @@ def test_baseline_reads_a_simple_letter():
     ans = baseline.read(text)
     assert ans["member_id"] == "HPX123456"
     assert ans["auth_number"] == "PA445566"
+
+
+def test_extension_keeps_its_authorization_number():
+    rec = core.to_record({"kind": "extension", "auth_number": None, "extends_auth_number": "RCA123", "lines": []})
+    assert rec["auth_number"] == "RCA123"

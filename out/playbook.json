@@ -1,0 +1,6 @@
+[
+ {"rule": "An extension keeps its authorization number. When the letter names only the authorization being extended, the record takes that number.", "from": "Dev pass: one extension letter came back with the number only under 'extends', and it would have reached the calendar without an authorization number. Fixed in the code that builds the record, not in the prompt."},
+ {"rule": "A member ID or NPI read from a faxed page is never trusted on its own. It must match the practice roster and pass the NPI check digit.", "from": "Dev pass: faxed pages produced single-digit misreads in member IDs and NPIs (a 2 read as 7, a 4 read as 9). Every one failed the roster or check-digit test and was held."},
+ {"rule": "If the reader marks its own answer low confidence, the letter goes to a person even when every other check passes.", "from": "Dev pass: every letter Claude marked low confidence had at least one wrong field."},
+ {"rule": "On faxed pages the quote check runs against Tesseract text, which garbles faxes, so right readings get held too. Those take a person a minute. The check stays on because it is what catches a field read from the wrong place.", "from": "Dev pass: 3 faxed letters were read correctly and still held because Tesseract could not find the quoted words."}
+]

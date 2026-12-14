@@ -127,10 +127,13 @@ def to_record(ans):
                 "quote": ln.get("quote", ""),
             }
         )
+    auth = clean_id(ans.get("auth_number"))
+    if ans.get("kind") == "extension" and not auth:
+        auth = clean_id(ans.get("extends_auth_number"))  # an extension keeps its authorization number
     return {
         "kind": ans.get("kind"),
         "member_id": clean_id(ans.get("member_id")),
-        "auth_number": clean_id(ans.get("auth_number")),
+        "auth_number": auth,
         "extends_auth": clean_id(ans.get("extends_auth_number")),
         "start": start.isoformat() if start else None,
         "end": end.isoformat() if end else None,
