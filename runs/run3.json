@@ -1,0 +1,1756 @@
+{
+ "answers": {
+  "L01": {
+   "auth_number": "PA22360641",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "08/04/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA22360641",
+    "dates": "Service Dates: 02/04/2027 - 08/04/2027",
+    "member_id": "Member ID: HPX103214808",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 2600,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 2,600 2,600 Approved"
+    },
+    {
+     "amount": 208,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 208 208 Approved"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 104 104 Approved"
+    }
+   ],
+   "member_id": "HPX103214808",
+   "notes": "All requested units approved in full; units approved for the full service period. Servicing provider NPI used rather than requesting provider NPI 1151006966.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "02/04/2027"
+  },
+  "L02": {
+   "auth_number": "PA78846550",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "06/26/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA78846550",
+    "dates": "Service Dates: 12/27/2026 - 06/26/2027",
+    "member_id": "Member ID: HPX999086212",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 3120,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 3,640 3,120 Modified"
+    },
+    {
+     "amount": 312,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 312 312 Approved"
+    },
+    {
+     "amount": 208,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 208 208 Approved"
+    }
+   ],
+   "member_id": "HPX999086212",
+   "notes": "97153 was approved at 3,120 units against 3,640 requested (status Modified), so the letter is partial. The units are totals for the full service period. The requesting provider NPI 1275110983 was ignored in favor of the servicing provider's NPI.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/27/2026"
+  },
+  "L03": {
+   "auth_number": "PA78763621",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "08/02/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA78763621",
+    "dates": "Service Dates: 02/02/2027 - 08/02/2027",
+    "member_id": "Member ID: HPX803391579",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 32,
+     "amount_unit": "units",
+     "cpt": "97151",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97151 Behavior identification assessment 32 32 Approved"
+    },
+    {
+     "amount": 1872,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 1,872 1,872 Approved"
+    },
+    {
+     "amount": 624,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 624 624 Approved"
+    },
+    {
+     "amount": 208,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 208 208 Approved"
+    }
+   ],
+   "member_id": "HPX803391579",
+   "notes": "All requested units approved as requested; units approved for the full service period. Servicing provider NPI used rather than requesting provider NPI 1531216582.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "02/02/2027"
+  },
+  "L04": {
+   "auth_number": "PA69591115",
+   "confidence": "medium",
+   "duration_days": null,
+   "end_date_as_printed": "06/07/2027",
+   "evidence": {
+    "auth_number": "Authorization # PA69591115",
+    "dates": "Service Dates: 12/03/2026 - 06/07/2027",
+    "member_id": "Member ID: HPX404639592",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 1560,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 2,080 1,560 Modified"
+    },
+    {
+     "amount": 312,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 312 312 Approved"
+    },
+    {
+     "amount": null,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "denied",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 208 0 Denied"
+    }
+   ],
+   "member_id": "HPX404639592",
+   "notes": "Fax scan is speckled and faint. The 97153 approved amount reads as 1,560; the comma is partly obscured, but the reading is fairly clear. Units are approved for the full service period. The servicing provider NPI is used, not the requesting BCBA's NPI 1674954056. 97156 was denied for missing caregiver goals and training schedule.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/03/2026"
+  },
+  "L05": {
+   "auth_number": "PA75582954",
+   "confidence": "medium",
+   "duration_days": null,
+   "end_date_as_printed": "07/16/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA75582954",
+    "dates": "Service Dates 01/16/2027 - 07/16/2027",
+    "member_id": "Member ID HPX861847559",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 1248,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 1,248 1,248 Approved"
+    },
+    {
+     "amount": 208,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 208 208 Approved"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 104 104 Approved"
+    }
+   ],
+   "member_id": "HPX861847559",
+   "notes": "Fax scan is speckled and low resolution. The member ID (HPX861847559), authorization number (PA75582954) and servicing NPI (1798727644) were legible but some digits are faint, so they are worth checking against the original. The letter also lists a requesting provider, Grace Holm, BCBA (NPI 1531108951); I reported the servicing provider's NPI instead. Units are 15 minutes each and approved for the full service period. Every line shows approved units equal to requested units.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "01/16/2027"
+  },
+  "L06": {
+   "auth_number": "PA18096961",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "07/19/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA18096961",
+    "dates": "Service Dates: 01/19/2027 - 07/19/2027",
+    "member_id": "Member ID: HPX852512085",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 1560,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 1,560 1,560 Approved"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 312 104 Modified"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 104 104 Approved"
+    }
+   ],
+   "member_id": "HPX852512085",
+   "notes": "97155 was requested at 312 units and approved at 104 units (status Modified), so this is a partial approval. Units are approved for the full service period. The letter lists both providers; the servicing provider NPI is reported, not the requesting BCBA's NPI 1151006966.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "01/19/2027"
+  },
+  "L07": {
+   "auth_number": "PA37161643",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "06/27/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA37161643",
+    "dates": "Service Dates 12/28/2026 - 06/27/2027",
+    "member_id": "Member ID: HPX946349315",
+    "provider_npi": "Servicing Provider Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 1872,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 1,872 1,872 (468 hrs) Approved"
+    },
+    {
+     "amount": 312,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 312 312 (78 hrs) Approved"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 104 104 (26 hrs) Approved"
+    }
+   ],
+   "member_id": "HPX946349315",
+   "notes": "The servicing provider NPI is degraded by fax speckle. The fourth digit could be read as 8 or 0, and the seventh digit as 7 or as a slash. The requesting provider NPI (1275110983, Marcus Ilunga BCBA) was not used. All three lines show approved units equal to the requested units, and the letter says units are approved for the full service period, so each line is reported per period.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/28/2026"
+  },
+  "L08": {
+   "auth_number": "PA51192398",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "07/27/2027",
+   "evidence": {
+    "auth_number": "Authorization #: PA51192398",
+    "dates": "Service Dates: 01/27/2027 - 07/27/2027",
+    "member_id": "Member ID: HPX469627176",
+    "provider_npi": "Servicing Provider: Northbrook Behavioral Partners (NPI 1798727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 2080,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 Adaptive behavior treatment by protocol 2,080 2,080 Approved"
+    },
+    {
+     "amount": 416,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 416 416 Approved"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 Family adaptive behavior treatment guidance 104 104 Approved"
+    }
+   ],
+   "member_id": "HPX469627176",
+   "notes": "All requested units were approved in full for the whole service period. The servicing provider NPI was used; the requesting provider NPI 1531216582 was not.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "01/27/2027"
+  },
+  "L09": {
+   "auth_number": "LF-2027-557940",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "July 30, 2027",
+   "evidence": {
+    "auth_number": "Your authorization number is LF-2027-557940",
+    "dates": "The approval starts on January 30, 2027 and ends on July 30, 2027",
+    "member_id": "Member ID: KN22476R",
+    "provider_npi": "Provider: Tom Alvarez, NPI 1674954056"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 35,
+     "amount_unit": "hours",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "35 hours per week of adaptive behavior treatment by protocol"
+    },
+    {
+     "amount": 3,
+     "amount_unit": "hours",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "3 hours per week of adaptive behavior treatment with protocol modification"
+    },
+    {
+     "amount": 1,
+     "amount_unit": "hours",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "1 hour per week of family adaptive behavior treatment guidance"
+    }
+   ],
+   "member_id": "KN22476R",
+   "notes": "Clean, legible letter. Services named without codes; mapped by name to 97153, 97155, 97156.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1674954056",
+   "start_date_as_printed": "January 30, 2027"
+  },
+  "L10": {
+   "auth_number": "LF-2027-669275",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "June 23, 2027",
+   "evidence": {
+    "auth_number": "authorization number is LF-2027-669275",
+    "dates": "The approval starts on December 24, 2026 and ends on June 23, 2027",
+    "member_id": "Member ID: KT596636",
+    "provider_npi": "Provider: Grace Holm, NPI 1531099951"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 20,
+     "amount_unit": "hours",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "We approved: 20 hours per week of adaptive behavior treatment by protocol (97153) (your provider asked for 25 hours per week"
+    },
+    {
+     "amount": 2,
+     "amount_unit": "hours",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "2 hours per week of adaptive behavior treatment with protocol modification (97155)"
+    },
+    {
+     "amount": 1,
+     "amount_unit": "hours",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "1 hour per week of family adaptive behavior treatment guidance (97156)"
+    }
+   ],
+   "member_id": "KT596636",
+   "notes": "Body text is heavily degraded by the fax scan. The plan approved part of the request: 97153 was cut from the requested 25 hours per week to 20 hours per week. Member ID characters are uncertain (read as KT596636). The auth number prefix is unclear (read as LF-2027-669275); the digits 2027-669275 are clearer. NPI digits are uncertain (read as 1531099951; the last digit could be 4). Dates are fairly legible.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531099951",
+   "start_date_as_printed": "December 24, 2026"
+  },
+  "L11": {
+   "auth_number": "LF-2027-880279",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "July 24, 2027",
+   "evidence": {
+    "auth_number": "Your authorization number is LF-2027-880279",
+    "dates": "The approval starts on January 24, 2027 and ends on July 24, 2027.",
+    "member_id": "Member ID: FU23380Y",
+    "provider_npi": "Provider: Dana Whitfield, NPI 1151006966"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 15,
+     "amount_unit": "hours",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "15 hours per week of adaptive behavior treatment by protocol (97153)"
+    },
+    {
+     "amount": 5,
+     "amount_unit": "hours",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "5 hours per week of adaptive behavior treatment with protocol modification (97155)"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "hours",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "8 hours per month of family adaptive behavior treatment guidance (97156)"
+    }
+   ],
+   "member_id": "FU23380Y",
+   "notes": "Clean letter; all fields clearly legible. Letter states the request was approved, so kind is approval.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1151006966",
+   "start_date_as_printed": "January 24, 2027"
+  },
+  "L12": {
+   "auth_number": "LF-2027-439064",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "July 8, 2027",
+   "evidence": {
+    "auth_number": "authorization number is LF-2027-439064",
+    "dates": "The approval starts on January 8, 2027 and ends on July 8, 2027",
+    "member_id": "Member ID: HH88373G",
+    "provider_npi": "Provider: Marcus Ilunga, NPI 1275110983"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 15,
+     "amount_unit": "hours",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "15 hours per week of adaptive behavior treatment by protocol"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "hours",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "4 hours per week of adaptive behavior treatment with protocol modification"
+    },
+    {
+     "amount": 1,
+     "amount_unit": "hours",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "1 hour per week of family adaptive behavior treatment guidance"
+    }
+   ],
+   "member_id": "HH88373G",
+   "notes": "Letter says 'approved part of' the request, so kind is partial; requested amounts and any denied services are not listed. Service codes mapped from service names.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1275110983",
+   "start_date_as_printed": "January 8, 2027"
+  },
+  "L13": {
+   "auth_number": "LF-2027-054041",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "July 10, 2027",
+   "evidence": {
+    "auth_number": "Your authorization number is LF-2027-054041",
+    "dates": "The approval starts on January 10, 2027 and ends on July 10, 2027",
+    "member_id": "Member ID: SL48884G",
+    "provider_npi": "Provider: Priya Raman, NPI 1531216582"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 18,
+     "amount_unit": "hours",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "18 hours per week of adaptive behavior treatment by protocol (97153)"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "hours",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "4 hours per week of adaptive behavior treatment with protocol modification (97155)"
+    },
+    {
+     "amount": 1,
+     "amount_unit": "hours",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "1 hour per week of family adaptive behavior treatment guidance (97156)"
+    }
+   ],
+   "member_id": "SL48884G",
+   "notes": "Clean, legible letter. The letter states the request was approved and prints no requested-vs-approved comparison, so it is classified as a full approval.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531216582",
+   "start_date_as_printed": "January 10, 2027"
+  },
+  "L14": {
+   "auth_number": null,
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": null,
+   "evidence": {
+    "auth_number": "",
+    "dates": "",
+    "member_id": "Member ID: XW79061V",
+    "provider_npi": "Provider: Tom Alvarez, NPI 1674954056"
+   },
+   "extends_auth_number": null,
+   "kind": "denial",
+   "lines": [
+    {
+     "amount": null,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "denied",
+     "per": "period",
+     "quote": "The services we denied are: adaptive behavior treatment by protocol (97153)"
+    },
+    {
+     "amount": null,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "denied",
+     "per": "period",
+     "quote": "adaptive behavior treatment with protocol modification (97155)"
+    },
+    {
+     "amount": null,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "denied",
+     "per": "period",
+     "quote": "family adaptive behavior treatment guidance (97156)"
+    }
+   ],
+   "member_id": "XW79061V",
+   "notes": "Full denial for missing diagnostic evaluation. No authorization number or authorization period is printed. The letter date (February 5, 2027) and date of birth were not used as authorization dates.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1674954056",
+   "start_date_as_printed": null
+  },
+  "L15": {
+   "auth_number": "KMB-A1961123",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "26-Jul-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB-A1961123",
+    "dates": "Authorized period: 26-Jan-2027 through 26-Jul-2027.",
+    "member_id": "Subscriber ID: KMB8125585219",
+    "provider_npi": "NPI: 1531109951"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 72,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol 72 72 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 8 8 AUTHORIZED"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance 4 4 AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB8125585219",
+   "notes": "All requested services authorized as submitted. This authorization replaces prior authorization KMB-A4273789; the new number KMB-A1961123 is reported.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531109951",
+   "start_date_as_printed": "26-Jan-2027"
+  },
+  "L16": {
+   "auth_number": "KMB-A6662685",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "16-Jul-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB-A6662685",
+    "dates": "Authorized period: 16-Jan-2027 through 16-Jul-2027.",
+    "member_id": "Subscriber ID: KMB7602969628",
+    "provider_npi": "NPI: 1151006966"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 120,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol 140 120 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 8 8 AUTHORIZED"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance 4 4 AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB7602969628",
+   "notes": "97153 reduced from 140 to 120 units/week requested vs authorized; letter states units were reduced after clinical review, so partial. All fields clearly legible.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1151006966",
+   "start_date_as_printed": "16-Jan-2027"
+  },
+  "L17": {
+   "auth_number": "KMB-A5616454",
+   "confidence": "medium",
+   "duration_days": null,
+   "end_date_as_printed": "15-Jul-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB-A5616454",
+    "dates": "Authorized period: 15-Jan-2027 through 15-Jul-2027",
+    "member_id": "Subscriber ID: KMB3256149051",
+    "provider_npi": "NPI 1275110983"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 120,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol 120 120 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 8 8 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance 8 8 AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB3256149051",
+   "notes": "Fax is faint and speckled. Subscriber ID (KMB3256149051), authorization number (KMB-A5616454) and NPI (1275110983) were read through noise; individual digits such as 0 versus 8 and 5 versus 6 could be misread. All three lines show requested amount equal to authorized amount, and the letter states 'All requested services were authorized as submitted.'",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1275110983",
+   "start_date_as_printed": "15-Jan-2027"
+  },
+  "L18": {
+   "auth_number": "KMB-A8394537",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "27-Jun-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB-A8394537",
+    "dates": "Authorized period: 28-Dec-2026 through 27-Jun-2027.",
+    "member_id": "Subscriber ID: KMB2424650274",
+    "provider_npi": "NPI: 1531216582"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 80,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol 80 80 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 8 8 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance 8 8 AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB2424650274",
+   "notes": "All requested services authorized as submitted. This authorization replaces prior authorization KMB-A5878384; auth_number is the new one. Units are 15 minutes, per week.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531216582",
+   "start_date_as_printed": "28-Dec-2026"
+  },
+  "L19": {
+   "auth_number": "KMB-A1845165",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "04-Jul-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB-A1845165",
+    "dates": "Authorized period: 04-Jan-2027 through 04-Jul-2027.",
+    "member_id": "Subscriber ID: KMB6575730014",
+    "provider_npi": "NPI: 1674954056"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 40,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 | Adaptive behavior treatment by protocol | 60 | 40 | AUTHORIZED"
+    },
+    {
+     "amount": 12,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 | Adaptive behavior treatment with protocol modification | 12 | 12 | AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 | Family adaptive behavior treatment guidance | 8 | 8 | AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB6575730014",
+   "notes": "97153 reduced from 60 to 40 units/week requested vs authorized; letter states units were reduced after clinical review, so kind is partial. All fields clearly legible.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1674954056",
+   "start_date_as_printed": "04-Jan-2027"
+  },
+  "L20": {
+   "auth_number": "KMB-A9945666",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "06-Aug-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB-A9945666",
+    "dates": "Authorized period: 06-Feb-2027 through 06-Aug-2027.",
+    "member_id": "Subscriber ID: KMB8542674147",
+    "provider_npi": "NPI: 1531109951"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 120,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 | Adaptive behavior treatment by protocol | 120 | 120 | AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 | Adaptive behavior treatment with protocol modification | 8 | 8 | AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 | Family adaptive behavior treatment guidance | 8 | 8 | AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB8542674147",
+   "notes": "All three requested services authorized as submitted (requested equals authorized units/week). All fields clearly legible.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531109951",
+   "start_date_as_printed": "06-Feb-2027"
+  },
+  "L21": {
+   "auth_number": "KMB A0344989",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "29-Jun-2027",
+   "evidence": {
+    "auth_number": "RE: Authorization KMB A0344989",
+    "dates": "Authorized period: 30-Dec-2026 through 29-Jun-2027.",
+    "member_id": "Subscriber ID: KMB5931513613",
+    "provider_npi": "NPI 1151016966"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 120,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol 120 120 AUTHORIZED"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification 12 4 AUTHORIZED"
+    },
+    {
+     "amount": 8,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance 8 8 AUTHORIZED"
+    }
+   ],
+   "member_id": "KMB5931513613",
+   "notes": "Partial: 97155 requested 12 units/week, authorized 4; letter states units were reduced after clinical review. The scan is degraded. The auth number was read as 'KMB A0344989'; its digits are faint, and the page 2 header is too blurry to confirm it. The NPI 1151016966 is faint, so its digits may be misread. The subscriber ID KMB5931513613 is also faint. A RECEIVED stamp partly overlaps the Determination column for the 97153/97155 rows, but the authorized amounts are legible. The 97156 requested value was read as 8.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1151016966",
+   "start_date_as_printed": "30-Dec-2026"
+  },
+  "L22": {
+   "auth_number": "5656712648",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "06/05/27",
+   "evidence": {
+    "auth_number": "AUTH # 5656712648",
+    "dates": "EFF 12/06/26 EXP 06/05/27",
+    "member_id": "MBR ID 91754544301",
+    "provider_npi": "SVC NPI 1798727644"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 260,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153-HM 260 MONTH AP"
+    },
+    {
+     "amount": 35,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 35 MONTH AP"
+    },
+    {
+     "amount": 17,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97156-HO 17 MONTH AP"
+    }
+   ],
+   "member_id": "91754544301",
+   "notes": "Status APPROVED; no requested amounts shown, so treated as full approval. Call ref # 525297428 is not the auth number. Servicing NPI used; requesting NPI 1275110983 ignored.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/06/26"
+  },
+  "L23": {
+   "auth_number": "0306367868",
+   "confidence": "medium",
+   "duration_days": null,
+   "end_date_as_printed": "06/19/27",
+   "evidence": {
+    "auth_number": "AUTH # 0306367868",
+    "dates": "EFF 12/20/26 EXP 06/19/27",
+    "member_id": "MBR ID 51806799432",
+    "provider_npi": "SVC NPI 1798727644"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 433,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153-HM 433 MONTH AP"
+    },
+    {
+     "amount": 52,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 52 MONTH AP"
+    },
+    {
+     "amount": 17,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97156-HO 17 MONTH AP"
+    }
+   ],
+   "member_id": "51806799432",
+   "notes": "The letter's STATUS reads PARTIAL, so kind is partial. However, all three printed lines show AP (approved), and the letter does not show requested amounts, so it does not say which service was reduced. Units are 15-minute units with the limit applied per calendar month. The servicing NPI (1798727644) was used, not the requesting NPI (1531216582). CALL REF # 010212962 is not the authorization number. All text was clearly legible.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/20/26"
+  },
+  "L24": {
+   "auth_number": "2017518866",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "06/07/27",
+   "evidence": {
+    "auth_number": "AUTH # 2017518866",
+    "dates": "EFF 12/08/26 EXP 06/07/27",
+    "member_id": "MBR ID 99920100099",
+    "provider_npi": "SVC NPI 1798727644"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 433,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153 HM 433 MONTH AP"
+    },
+    {
+     "amount": 35,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 35 MONTH AP"
+    },
+    {
+     "amount": 17,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97156-HO 17 MONTH AP"
+    }
+   ],
+   "member_id": "99920100099",
+   "notes": "The RECEIVED 12/05/26 stamp covers part of the member ID, so 99920100099 may be misread. Verify it against the member record. The call reference number is also hidden by the stamp and was not used. Status reads APPROVED and every line is marked AP. The letter prints no requested amounts, so this is reported as an approval. The servicing NPI (1798727644) was taken over the requesting NPI (1674954056). Faint fax print made the dates and NPIs harder to read, but they appear legible.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/08/26"
+  },
+  "L25": {
+   "auth_number": "4463385097",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "06/17/27",
+   "evidence": {
+    "auth_number": "AUTH # 4463385097",
+    "dates": "EFF 12/18/26 EXP 06/17/27",
+    "member_id": "MBR ID 03403578401",
+    "provider_npi": "SVC NPI 1798727644"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 260,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153-HM 260 MONTH AP"
+    },
+    {
+     "amount": 87,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 87 MONTH AP"
+    },
+    {
+     "amount": 35,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97156-HO 35 MONTH AP"
+    }
+   ],
+   "member_id": "03403578401",
+   "notes": "Status APPROVED; all lines AP with no requested amounts shown. Call ref # 882116503 is not the auth number. Servicing NPI used; requesting NPI 1531109951 ignored.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "12/18/26"
+  },
+  "L26": {
+   "auth_number": "2796229994",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "07/29/27",
+   "evidence": {
+    "auth_number": "AUTH # 2796229994",
+    "dates": "EFF 01/29/27 EXP 07/29/27",
+    "member_id": "MBR ID 71119762337",
+    "provider_npi": ""
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 520,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153 HM 520 MONTH AP"
+    },
+    {
+     "amount": 52,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 52 MONTH AP"
+    },
+    {
+     "amount": null,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "denied",
+     "per": "month",
+     "quote": "97156-HO 0 MONTH DN"
+    }
+   ],
+   "member_id": "71119762337",
+   "notes": "The SVC NPI and REQ NPI are covered by a 'RECEIVED 01/19/27' stamp and cannot be read reliably, so servicing_provider_npi is null. The fax is speckled. The member ID (71119762337), the auth number (2796229994, possibly 2706229994) and the expiration date (07/29/27) were hard to read. Call Ref 490244333 is a call reference number, not the authorization number. 97156 is denied: 'caregiver participation not documented'. Units are 15-minute units with limits per calendar month.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": null,
+   "start_date_as_printed": "01/29/27"
+  },
+  "L27": {
+   "auth_number": "0410386426",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "07/23/27",
+   "evidence": {
+    "auth_number": "AUTH # 0410386426",
+    "dates": "EFF 01/23/27 EXP 07/23/27",
+    "member_id": "MBR ID 23521762786",
+    "provider_npi": "SVC NPI 1798727644"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 173,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153-HM 173 MONTH AP"
+    },
+    {
+     "amount": 52,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 52 MONTH AP"
+    },
+    {
+     "amount": 35,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97156-HO 35 MONTH AP"
+    }
+   ],
+   "member_id": "23521762786",
+   "notes": "Status APPROVED; no requested amounts shown, so treated as full approval. Call ref # 087016284 is not the auth number. Servicing NPI used rather than requesting NPI 1275110983.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "01/23/27"
+  },
+  "L28": {
+   "auth_number": "8738337061",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "07/16/27",
+   "evidence": {
+    "auth_number": "AUTH # 8738337061",
+    "dates": "EFF 01/16/27 EXP 07/16/27",
+    "member_id": "MBR ID 47190102380",
+    "provider_npi": "SVC NPI 1798727644"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 607,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97153-HM 607 MONTH AP"
+    },
+    {
+     "amount": 52,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97155-HO 52 MONTH AP"
+    },
+    {
+     "amount": 17,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "month",
+     "quote": "97156-HO 17 MONTH AP"
+    }
+   ],
+   "member_id": "47190102380",
+   "notes": "Status APPROVED with all lines marked AP; no requested amounts shown to compare. Call ref # 691611902 is not the auth number. Servicing NPI used, not requesting NPI 1531216582.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727644",
+   "start_date_as_printed": "01/16/27"
+  },
+  "L29": {
+   "auth_number": null,
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": null,
+   "evidence": {
+    "auth_number": "",
+    "dates": "",
+    "member_id": "ID: R68761076",
+    "provider_npi": ""
+   },
+   "extends_auth_number": null,
+   "kind": "pended",
+   "lines": [],
+   "member_id": "R68761076",
+   "notes": "Request for additional information; no decision made and no authorization issued. Reference number L29-1076 is a fax reference, not an authorization number. No NPI or authorization period printed.",
+   "respond_by_as_printed": "December 18, 2026",
+   "servicing_provider_npi": null,
+   "start_date_as_printed": null
+  },
+  "L30": {
+   "auth_number": "RC-A6425568",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "06/26/2027",
+   "evidence": {
+    "auth_number": "Authorization number RC-A6425568",
+    "dates": "approved from 12/27/2026 to 06/26/2027",
+    "member_id": "ID: R41144624",
+    "provider_npi": "(NPI 1598727644)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 80,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol: 80 units per week (20 hours)"
+    },
+    {
+     "amount": 24,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification: 24 units per week (6 hours)"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance: 4 units per week (1 hour)"
+    }
+   ],
+   "member_id": "R41144624",
+   "notes": "The fax is heavily degraded and the body text is barely legible. The member ID (R41144624), authorization number (RC-A6425568), NPI (1598727644) and the period dates (12/27/2026 to 06/26/2027) are best-effort readings, and any of their digits may be misread. Please verify these against the original. The service codes and the units per week (80/24/4) are more legible because the hour equivalents (20/6/1 hours) are consistent with them. The letter is headed 'AUTHORIZATION APPROVED' and shows no requested-versus-approved difference, so it is classified as an approval.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1598727644",
+   "start_date_as_printed": "12/27/2026"
+  },
+  "L31": {
+   "auth_number": "RCA9272355",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "01/28/2027",
+   "evidence": {
+    "auth_number": "Authorization RCA9272355",
+    "dates": "The new end date is 01/28/2027.",
+    "member_id": "ID: R03310371",
+    "provider_npi": ""
+   },
+   "extends_auth_number": "RCA9272355",
+   "kind": "extension",
+   "lines": [],
+   "member_id": "R03310371",
+   "notes": "Extension of existing authorization RCA9272355. The previous end date was 11/29/2026, and the new end date is 01/28/2027. No new authorization number was issued, so auth_number is the existing one being extended. No start date and no provider NPI are printed. The letter is dated February 4, 2027, which is after the new end date of 01/28/2027; you may want to verify this with the plan.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": null,
+   "start_date_as_printed": null
+  },
+  "L32": {
+   "auth_number": null,
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": null,
+   "evidence": {
+    "auth_number": "",
+    "dates": "",
+    "member_id": "ID: R97298578",
+    "provider_npi": ""
+   },
+   "extends_auth_number": null,
+   "kind": "pended",
+   "lines": [],
+   "member_id": "R97298578",
+   "notes": "Pended request for additional information; plan states no authorization has been issued. Reference number L32-8578 is a fax reference, not an authorization number. No NPI or authorization period printed. Requested services (97153, 97155, 97156) not listed as lines because nothing was decided.",
+   "respond_by_as_printed": "February 3, 2027",
+   "servicing_provider_npi": null,
+   "start_date_as_printed": null
+  },
+  "L33": {
+   "auth_number": "RCA7687062",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "02/14/2027",
+   "evidence": {
+    "auth_number": "Authorization RCA7687062",
+    "dates": "The new end date is 02/14/2027.",
+    "member_id": "ID: R40475520",
+    "provider_npi": ""
+   },
+   "extends_auth_number": "RCA7687062",
+   "kind": "extension",
+   "lines": [],
+   "member_id": "R40475520",
+   "notes": "Extension of existing authorization RCA7687062; prior end date 12/16/2026, new end date 02/14/2027. No new start date printed. No provider NPI printed. All services and unit limits unchanged, so no service lines.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": null,
+   "start_date_as_printed": null
+  },
+  "L34": {
+   "auth_number": "RCA2014974",
+   "confidence": "low",
+   "duration_days": null,
+   "end_date_as_printed": "06/22/2027",
+   "evidence": {
+    "auth_number": "Authorization number RCA2014974 is approved",
+    "dates": "from 12/23/2026 to 06/22/2027",
+    "member_id": "ID: R22650415",
+    "provider_npi": "NPI 1798727444"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 70,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97153 Adaptive behavior treatment by protocol: 70 units per week (17.5 hours)"
+    },
+    {
+     "amount": 12,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97155 Adaptive behavior treatment with protocol modification: 12 units per week (3 hours)"
+    },
+    {
+     "amount": 4,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "week",
+     "quote": "97156 Family adaptive behavior treatment guidance: 4 units per week (1 hour)"
+    }
+   ],
+   "member_id": "R22650415",
+   "notes": "The scan is heavily degraded, so most of the text was hard to read. Member ID: the digits of R22650415 are uncertain. Authorization number: RCA2014974 is uncertain, especially the last digits. Dates: 12/23/2026 and 06/22/2027 are uncertain. NPI: 1798727444 is uncertain; the digit count and values are hard to make out. 97153 amount: read as 70 units per week. The printed figure could be 60 or 69, but 70 is consistent with the legible '(17.5 hours)'. 97155 and 97156: read as 12 and 4 units per week, consistent with 3 hours and 1 hour. The letter is headed 'AUTHORIZATION APPROVED' and shows no reductions, so kind is approval. Please verify all identifiers against a clearer copy.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1798727444",
+   "start_date_as_printed": "12/23/2026"
+  },
+  "L35": {
+   "auth_number": "UT789175",
+   "confidence": "low",
+   "duration_days": 180,
+   "end_date_as_printed": null,
+   "evidence": {
+    "auth_number": "Approval number UT789175",
+    "dates": "valid for 180 days beginning 12/10/2026",
+    "member_id": "Participant ID UT-291716-01",
+    "provider_npi": "Grace Holm, BCBA (NPI 1531109951)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 2600,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 2,600 units total"
+    },
+    {
+     "amount": 520,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 520 units total"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 104 units total"
+    }
+   ],
+   "member_id": "UT-291716-01",
+   "notes": "The RECEIVED stamp covers part of the NPI. The digits '153' and '109951' are legible, but the fourth digit is obscured; it appears to be '1'. Please verify the NPI against the source. The letter gives a 180-day duration rather than an end date. The hours-per-week figures are approximate and parenthetical, so units totals are reported.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531109951",
+   "start_date_as_printed": "12/10/2026"
+  },
+  "L36": {
+   "auth_number": "UT225332",
+   "confidence": "high",
+   "duration_days": 180,
+   "end_date_as_printed": null,
+   "evidence": {
+    "auth_number": "Approval number UT225332",
+    "dates": "valid for 180 days beginning 02/03/2027",
+    "member_id": "Participant ID UT-945282-01",
+    "provider_npi": "Dana Whitfield, BCBA (NPI 1151006966)"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 832,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 832 units total"
+    },
+    {
+     "amount": 312,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 312 units total"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 104 units total"
+    }
+   ],
+   "member_id": "UT-945282-01",
+   "notes": "Letter says 'approved in part' and that fewer hours of 97153 were approved than requested; requested amounts not printed. Period given as start date plus 180 days, so end date left null. Units reported as totals for the period; the approximate hrs/wk figures are not the approved limit. Only one NPI printed (the submitting BCBA), used as servicing provider.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1151006966",
+   "start_date_as_printed": "02/03/2027"
+  },
+  "L37": {
+   "auth_number": "UT778689",
+   "confidence": "medium",
+   "duration_days": null,
+   "end_date_as_printed": "06/27/2027",
+   "evidence": {
+    "auth_number": "Approval number UT778689",
+    "dates": "valid from 12/30/2026 through 06/27/2027",
+    "member_id": "Participant ID UT-086016-01",
+    "provider_npi": "(NPI 1275110983)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 1560,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 1,560 units total"
+    },
+    {
+     "amount": 416,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 416 units total"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 104 units total"
+    }
+   ],
+   "member_id": "UT-086016-01",
+   "notes": "Fax scan is speckled. The RECEIVED stamp partly covers 'NPI' after the BCBA's name, but the NPI digits 1275110983 on the next line are legible. The letter says the request was approved and shows no reduced or requested amounts, so it is classed as an approval. Units are totals for the approval period; the hours-per-week figures are only approximations. The letter date reads 12/24/2026.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1275110983",
+   "start_date_as_printed": "12/30/2026"
+  },
+  "L38": {
+   "auth_number": "UT641640",
+   "confidence": "high",
+   "duration_days": 180,
+   "end_date_as_printed": null,
+   "evidence": {
+    "auth_number": "Approval number UT641640",
+    "dates": "valid for 180 days beginning 02/05/2027",
+    "member_id": "Participant ID UT-792827-01",
+    "provider_npi": "Priya Raman, BCBA-D (NPI 1531216582)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 1040,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 1,040 units total"
+    },
+    {
+     "amount": 312,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 312 units total"
+    },
+    {
+     "amount": 208,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 208 units total"
+    }
+   ],
+   "member_id": "UT-792827-01",
+   "notes": "Letter gives start date and 180-day duration; no end date printed. Units are totals for the period; the approximate hrs/wk figures are parenthetical and not reported. Only one NPI printed (submitting BCBA). Fax cover page contains no authorization details.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531216582",
+   "start_date_as_printed": "02/05/2027"
+  },
+  "L39": {
+   "auth_number": "UT728474",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "08/04/2027",
+   "evidence": {
+    "auth_number": "Approval number UT728474",
+    "dates": "valid from 02/06/2027 through 08/04/2027",
+    "member_id": "Participant ID UT-698517-01",
+    "provider_npi": "Tom Alvarez, BCBA (NPI 1674954056)"
+   },
+   "extends_auth_number": null,
+   "kind": "approval",
+   "lines": [
+    {
+     "amount": 1872,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 1,872 units total"
+    },
+    {
+     "amount": 520,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 520 units total"
+    },
+    {
+     "amount": 208,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 208 units total"
+    }
+   ],
+   "member_id": "UT-698517-01",
+   "notes": "Letter states the Fund approved the request; no reduction is mentioned. Units are totals for the approval period. The approximate hours per week in parentheses were not used. The only NPI printed is the submitting BCBA's, so it is reported as the provider NPI.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1674954056",
+   "start_date_as_printed": "02/06/2027"
+  },
+  "L40": {
+   "auth_number": "UT657582",
+   "confidence": "high",
+   "duration_days": null,
+   "end_date_as_printed": "08/09/2027",
+   "evidence": {
+    "auth_number": "Approval number UT657582",
+    "dates": "valid from 02/11/2027 through 08/09/2027",
+    "member_id": "Participant ID UT-059347-01",
+    "provider_npi": "Grace Holm, BCBA (NPI 1531109951)"
+   },
+   "extends_auth_number": null,
+   "kind": "partial",
+   "lines": [
+    {
+     "amount": 832,
+     "amount_unit": "units",
+     "cpt": "97153",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97153 832 units total"
+    },
+    {
+     "amount": 520,
+     "amount_unit": "units",
+     "cpt": "97155",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97155 520 units total"
+    },
+    {
+     "amount": 104,
+     "amount_unit": "units",
+     "cpt": "97156",
+     "decision": "approved",
+     "per": "period",
+     "quote": "97156 104 units total"
+    }
+   ],
+   "member_id": "UT-059347-01",
+   "notes": "Letter states 'approved in part' and that fewer hours of 97153 were approved than requested; the requested amount is not printed. Amounts are period totals in units ('units total'); the approximate hrs/wk figures were not used. The only NPI printed belongs to the submitting BCBA, Grace Holm, and it was taken as the provider NPI. Page 1 is a fax cover sheet.",
+   "respond_by_as_printed": null,
+   "servicing_provider_npi": "1531109951",
+   "start_date_as_printed": "02/11/2027"
+  }
+ },
+ "effort": "medium",
+ "model": "claude-opus-5-5",
+ "prompt_hash": {
+  "L01": "f7acaff867d978ef",
+  "L02": "e6afd382dc0415db",
+  "L03": "271462d315d86387",
+  "L04": "93ddd20846f88b65",
+  "L05": "4a765f4af1e7b3fa",
+  "L06": "da5cec9da3cb6107",
+  "L07": "e542edfa93d9a785",
+  "L08": "bec9ee475cbffb53",
+  "L09": "72dd5de82303bdfa",
+  "L10": "b158b8ecc32a60b2",
+  "L11": "e084c76f2278f3a5",
+  "L12": "c28809b41af4d46c",
+  "L13": "327c22d474658858",
+  "L14": "eb8c41fab229d2b2",
+  "L15": "3627a05151914814",
+  "L16": "f3d866568d187d76",
+  "L17": "9564c0f0c02e1f6d",
+  "L18": "604eb319c153163a",
+  "L19": "b0b8303db748c08b",
+  "L20": "d93e6cf02a668c37",
+  "L21": "6dca4917dbdbdf9e",
+  "L22": "38af85e2be9a4d63",
+  "L23": "06c71ab80ed4108b",
+  "L24": "942a46ef7b7147ec",
+  "L25": "542aa6ac7b40c2f2",
+  "L26": "12b133df9ed006cb",
+  "L27": "3644b7322d1a3cd3",
+  "L28": "4d5e5f83e8d767ac",
+  "L29": "15748542594c23fb",
+  "L30": "1b1a2c55a075c0c9",
+  "L31": "de40e11be59c48c5",
+  "L32": "23e8988f6544445a",
+  "L33": "69eea4bcaec3c600",
+  "L34": "c7b22d16b0ecb51e",
+  "L35": "b14deb6facab503c",
+  "L36": "de0d227596c466fe",
+  "L37": "ee60f6e49ef1eb93",
+  "L38": "e4792bdb73f77e40",
+  "L39": "c7696730097807c1",
+  "L40": "155bd28a5e060971"
+ }
+}

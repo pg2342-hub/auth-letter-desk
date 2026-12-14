@@ -11,7 +11,31 @@
    },
    "cost": 0.5082,
    "label": "dev pass 1"
+  },
+  {
+   "run": 2,
+   "letters": 40,
+   "usage": {
+    "input_tokens": 134293,
+    "output_tokens": 22642,
+    "cache_read_input_tokens": 94920,
+    "cache_creation_input_tokens": 0
+   },
+   "cost": 0.5045,
+   "label": "final pass, runs 2 and 3 (run 1 reused, same prompt)"
+  },
+  {
+   "run": 3,
+   "letters": 40,
+   "usage": {
+    "input_tokens": 134293,
+    "output_tokens": 22656,
+    "cache_read_input_tokens": 94920,
+    "cache_creation_input_tokens": 0
+   },
+   "cost": 0.5046,
+   "label": "final pass, runs 2 and 3 (run 1 reused, same prompt)"
   }
  ],
- "total": 0.5082
+ "total": 1.5173
 }
