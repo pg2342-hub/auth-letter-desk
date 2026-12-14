@@ -286,11 +286,12 @@ function calendar(){
  const o=rows.filter(over), hrs=o.reduce((a,r)=>a+r.over_schedule.reduce((b,v)=>b+(v.scheduled_h_wk-v.approved_h_wk),0),0);
  $('#calnote').innerHTML=`${rows.filter(due45).length} reauthorization requests are due in the next 45 days. ${o.length} children are scheduled above what their payer approved, ${hrs.toFixed(1)} hours a week in all. Select a row to open its letter.`;
 }
+function sumChecks(cs){const q=cs.filter(c=>c[0]==='quote').length;const rest=cs.filter(c=>c[0]!=='quote').map(c=>c[1]);if(q)rest.push(`${q} quoted ${q===1?'field':'fields'} not found in the page text`);return rest;}
 function queue(){
  const held=D.letters.filter(l=>l.readers[D.main].outcome==='held');
  const right=held.filter(l=>!l.readers[D.main].wrong.length).length;
  $('#queuelead').textContent=`${held.length} of 40 letters were held. In ${right} of them the reading was right and a check could not confirm it, mostly quoted words that Tesseract could not find on a faxed page; the other ${held.length-right} had a real misread that a check caught. A person confirms each against the page in a minute or two.`;
- $('#held tbody').innerHTML=held.map(l=>`<tr><td class="n"><a href="#" data-id="${l.id}">${l.id}</a></td><td>${esc(l.child)}<div class="ch">${esc(l.payer)}, ${l.scan}</div></td><td>${l.readers[D.main].checks.map(c=>esc(c[1])).join('<br>')}</td><td>${l.readers[D.main].wrong.length?'wrong on '+l.readers[D.main].wrong.map(esc).join(', '):'right'}</td></tr>`).join('');
+ $('#held tbody').innerHTML=held.map(l=>`<tr><td class="n"><a href="#" data-id="${l.id}">${l.id}</a></td><td>${esc(l.child)}<div class="ch">${esc(l.payer)}, ${l.scan}</div></td><td>${sumChecks(l.readers[D.main].checks).map(esc).join('<br>')}</td><td>${l.readers[D.main].wrong.length?'wrong on '+l.readers[D.main].wrong.map(esc).join(', '):'right'}</td></tr>`).join('');
  document.querySelectorAll('#held a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.id);document.querySelector('.desk').scrollIntoView({behavior:'smooth'})}));
 }
 function play(){ $('#play').innerHTML=D.playbook.map(p=>`<li><b>${esc(p.rule)}</b> <span class="ch">${esc(p.from)}</span></li>`).join('')||'<li>None yet.</li>'; }

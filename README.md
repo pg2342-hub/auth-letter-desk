@@ -23,6 +23,19 @@ Page: https://pranavgudise.dev/auth-letter-desk/
 
 The gate is **no wrong record reaches the calendar**. A held letter costs a person a minute or two. A wrong record that gets released costs unpaid sessions or a missed reauthorization.
 
+## Results
+
+Same 40 letters, same checks, gate = no wrong record reaches the calendar.
+
+| Reader | Right, straight to the calendar | Held for a person | Wrong and released |
+|---|---|---|---|
+| Tesseract text read with regular expressions | 15 | 21 | 4 |
+| Claude (claude-opus-5-5), run 1 | 28 | 12 | 0 |
+| Claude, run 2 | 28 | 12 | 0 |
+| Claude, run 3 | 28 | 12 | 0 |
+
+All 12 held letters were faxed pages. In most of them a check caught a real misread, like a digit in a member ID or NPI or an end date. The rest were read right but couldn't be confirmed. Across all three runs, Claude cost $1.52 for 120 letter reads through the Batches API. On the calendar, 9 children are scheduled above what their payer approved, 40.2 hours a week in all, and 2 reauthorization requests are due within 45 days.
+
 ## Data
 
 Everything here is invented: the 40 letters, the six payers, the practice, its 40 children, and every ID. No real health information is used. The six letter layouts follow common payer styles:
