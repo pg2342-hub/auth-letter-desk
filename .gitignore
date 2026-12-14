@@ -1,0 +1,4 @@
+data/letters_html/*.raw.png
+__pycache__/
+.pytest_cache/
+.ruff_cache/

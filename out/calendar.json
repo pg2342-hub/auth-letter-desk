@@ -1,0 +1,625 @@
+{
+ "as_of": "2026-12-14",
+ "held": {
+  "L03": [
+   [
+    "units",
+    "97156: no approved amount"
+   ]
+  ],
+  "L04": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "units",
+    "97156: no approved amount"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L05": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L07": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L09": [
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ]
+  ],
+  "L10": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L11": [
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "units",
+    "97156: no approved amount"
+   ]
+  ],
+  "L12": [
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ]
+  ],
+  "L13": [
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "units",
+    "97156: no approved amount"
+   ]
+  ],
+  "L17": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L21": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L23": [
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L24": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L26": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L27": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ]
+  ],
+  "L30": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L34": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L35": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L36": [
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ]
+  ],
+  "L37": [
+   [
+    "member",
+    "Member ID None is not on the practice roster"
+   ],
+   [
+    "auth",
+    "An approval with no authorization number"
+   ],
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ],
+   [
+    "lines",
+    "An approval with no approved service"
+   ],
+   [
+    "npi",
+    "Provider NPI None fails the NPI check digit"
+   ]
+  ],
+  "L38": [
+   [
+    "dates",
+    "Dates did not parse: [None, None]"
+   ]
+  ]
+ },
+ "rows": [
+  {
+   "auth_number": "PA22360641",
+   "doc_id": "L01",
+   "end": "2027-08-04",
+   "kind": "approval",
+   "name": "Mason Okafor",
+   "over_schedule": [],
+   "patient_id": "P101",
+   "payer": "Harbor Point Health Plan",
+   "reauth_due": "2027-07-14",
+   "site": "Brooklyn",
+   "start": "2027-02-04"
+  },
+  {
+   "auth_number": "PA78846550",
+   "doc_id": "L02",
+   "end": "2027-06-26",
+   "kind": "partial",
+   "name": "Ava Lindqvist",
+   "over_schedule": [
+    {
+     "approved_h_wk": 30.0,
+     "cpt": "97153",
+     "scheduled_h_wk": 35.0
+    }
+   ],
+   "patient_id": "P102",
+   "payer": "Harbor Point Health Plan",
+   "reauth_due": "2027-06-05",
+   "site": "Queens",
+   "start": "2026-12-27"
+  },
+  {
+   "auth_number": "PA18096961",
+   "doc_id": "L06",
+   "end": "2027-07-19",
+   "kind": "partial",
+   "name": "Isla Quinlan",
+   "over_schedule": [
+    {
+     "approved_h_wk": 1.0,
+     "cpt": "97155",
+     "scheduled_h_wk": 3.0
+    }
+   ],
+   "patient_id": "P106",
+   "payer": "Harbor Point Health Plan",
+   "reauth_due": "2027-06-28",
+   "site": "Yonkers",
+   "start": "2027-01-19"
+  },
+  {
+   "auth_number": "PAS51192398",
+   "doc_id": "L08",
+   "end": "2027-07-27",
+   "kind": "approval",
+   "name": "Maya Brennan",
+   "over_schedule": [],
+   "patient_id": "P108",
+   "payer": "Harbor Point Health Plan",
+   "reauth_due": "2027-07-06",
+   "site": "Queens",
+   "start": "2027-01-27"
+  },
+  {
+   "doc_id": "L14",
+   "kind": "denial",
+   "name": "Nora Rios",
+   "patient_id": "P114",
+   "payer": "Lantern Family Health",
+   "respond_by": null,
+   "site": "Queens"
+  },
+  {
+   "auth_number": "KMB-A1961123",
+   "doc_id": "L15",
+   "end": "2027-07-26",
+   "kind": "approval",
+   "name": "Elijah Castillo",
+   "over_schedule": [],
+   "patient_id": "P115",
+   "payer": "Keystone Mutual Benefits",
+   "reauth_due": "2027-07-12",
+   "site": "Yonkers",
+   "start": "2027-01-26"
+  },
+  {
+   "auth_number": "KMB-A6662685",
+   "doc_id": "L16",
+   "end": "2027-07-16",
+   "kind": "partial",
+   "name": "Ruby Petrov",
+   "over_schedule": [
+    {
+     "approved_h_wk": 30.0,
+     "cpt": "97153",
+     "scheduled_h_wk": 35.0
+    }
+   ],
+   "patient_id": "P116",
+   "payer": "Keystone Mutual Benefits",
+   "reauth_due": "2027-07-02",
+   "site": "Brooklyn",
+   "start": "2027-01-16"
+  },
+  {
+   "auth_number": "KMB-A8394537",
+   "doc_id": "L18",
+   "end": "2027-06-27",
+   "kind": "approval",
+   "name": "Ivy Sorensen",
+   "over_schedule": [],
+   "patient_id": "P118",
+   "payer": "Keystone Mutual Benefits",
+   "reauth_due": "2027-06-13",
+   "site": "Yonkers",
+   "start": "2026-12-28"
+  },
+  {
+   "auth_number": "KMB-A1845165",
+   "doc_id": "L19",
+   "end": "2027-07-04",
+   "kind": "partial",
+   "name": "Julian Haddad",
+   "over_schedule": [
+    {
+     "approved_h_wk": 10.0,
+     "cpt": "97153",
+     "scheduled_h_wk": 15.0
+    }
+   ],
+   "patient_id": "P119",
+   "payer": "Keystone Mutual Benefits",
+   "reauth_due": "2027-06-20",
+   "site": "Brooklyn",
+   "start": "2027-01-04"
+  },
+  {
+   "auth_number": "KMB-A9945666",
+   "doc_id": "L20",
+   "end": "2027-08-06",
+   "kind": "approval",
+   "name": "Hazel Kowalczyk",
+   "over_schedule": [],
+   "patient_id": "P120",
+   "payer": "Keystone Mutual Benefits",
+   "reauth_due": "2027-07-23",
+   "site": "Queens",
+   "start": "2027-02-06"
+  },
+  {
+   "auth_number": "5656712648",
+   "doc_id": "L22",
+   "end": "2027-06-05",
+   "kind": "approval",
+   "name": "Clara Weiss",
+   "over_schedule": [],
+   "patient_id": "P122",
+   "payer": "Sentinel Behavioral Health",
+   "reauth_due": "2027-05-15",
+   "site": "Brooklyn",
+   "start": "2026-12-06"
+  },
+  {
+   "auth_number": "4463385097",
+   "doc_id": "L25",
+   "end": "2027-06-17",
+   "kind": "approval",
+   "name": "Mason Brennan",
+   "over_schedule": [],
+   "patient_id": "P125",
+   "payer": "Sentinel Behavioral Health",
+   "reauth_due": "2027-05-27",
+   "site": "Brooklyn",
+   "start": "2026-12-18"
+  },
+  {
+   "auth_number": "8738337061",
+   "doc_id": "L28",
+   "end": "2027-07-16",
+   "kind": "approval",
+   "name": "Sofia Mbeki",
+   "over_schedule": [],
+   "patient_id": "P128",
+   "payer": "Sentinel Behavioral Health",
+   "reauth_due": "2027-06-25",
+   "site": "Brooklyn",
+   "start": "2027-01-16"
+  },
+  {
+   "doc_id": "L29",
+   "kind": "pended",
+   "name": "Noah Doyle",
+   "patient_id": "P129",
+   "payer": "Riverbend Care Alliance",
+   "respond_by": "2026-12-18",
+   "site": "Queens"
+  },
+  {
+   "auth_number": "RCA9272355",
+   "doc_id": "L31",
+   "end": "2027-01-28",
+   "kind": "extension",
+   "name": "Ethan Rios",
+   "over_schedule": [],
+   "patient_id": "P131",
+   "payer": "Riverbend Care Alliance",
+   "reauth_due": "2026-12-29",
+   "site": "Brooklyn",
+   "start": "2026-06-01"
+  },
+  {
+   "doc_id": "L32",
+   "kind": "pended",
+   "name": "Maya Castillo",
+   "patient_id": "P132",
+   "payer": "Riverbend Care Alliance",
+   "respond_by": "2027-02-03",
+   "site": "Queens"
+  },
+  {
+   "auth_number": "RCA7687062",
+   "doc_id": "L33",
+   "end": "2027-02-14",
+   "kind": "extension",
+   "name": "Lucas Petrov",
+   "over_schedule": [],
+   "patient_id": "P133",
+   "payer": "Riverbend Care Alliance",
+   "reauth_due": "2027-01-15",
+   "site": "Yonkers",
+   "start": "2026-06-18"
+  },
+  {
+   "auth_number": "UT728474",
+   "doc_id": "L39",
+   "end": "2027-08-04",
+   "kind": "approval",
+   "name": "Elijah Weiss",
+   "over_schedule": [
+    {
+     "approved_h_wk": 0.17,
+     "cpt": "97153",
+     "scheduled_h_wk": 18.0
+    },
+    {
+     "approved_h_wk": 0.05,
+     "cpt": "97155",
+     "scheduled_h_wk": 5.0
+    },
+    {
+     "approved_h_wk": 0.02,
+     "cpt": "97156",
+     "scheduled_h_wk": 2.0
+    }
+   ],
+   "patient_id": "P139",
+   "payer": "Union Trades Health Fund",
+   "reauth_due": "2027-07-21",
+   "site": "Yonkers",
+   "start": "2027-02-06"
+  },
+  {
+   "auth_number": "UT657582",
+   "doc_id": "L40",
+   "end": "2027-08-09",
+   "kind": "partial",
+   "name": "Ruby Achebe",
+   "over_schedule": [
+    {
+     "approved_h_wk": 0.08,
+     "cpt": "97153",
+     "scheduled_h_wk": 12.0
+    },
+    {
+     "approved_h_wk": 0.05,
+     "cpt": "97155",
+     "scheduled_h_wk": 5.0
+    },
+    {
+     "approved_h_wk": 0.01,
+     "cpt": "97156",
+     "scheduled_h_wk": 1.0
+    }
+   ],
+   "patient_id": "P140",
+   "payer": "Union Trades Health Fund",
+   "reauth_due": "2027-07-26",
+   "site": "Brooklyn",
+   "start": "2027-02-11"
+  }
+ ],
+ "source": "baseline"
+}

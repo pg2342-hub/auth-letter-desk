@@ -1,0 +1,1900 @@
+{
+ "baseline": {
+  "letters": {
+   "L01": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "PA22360641",
+     "confidence": "high",
+     "dates_printed": [
+      "02/04/2027",
+      "08/04/2027"
+     ],
+     "end": "2027-08-04",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 2600
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 208
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 104
+      }
+     ],
+     "member_id": "HPX103214808",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2027-02-04"
+    },
+    "wrong": []
+   },
+   "L02": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "PA78846550",
+     "confidence": "high",
+     "dates_printed": [
+      "12/27/2026",
+      "06/26/2027"
+     ],
+     "end": "2027-06-26",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 3120
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 312
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 208
+      }
+     ],
+     "member_id": "HPX999086212",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2026-12-27"
+    },
+    "wrong": []
+   },
+   "L03": {
+    "checks": [
+     [
+      "units",
+      "97156: no approved amount"
+     ]
+    ],
+    "fields_right": 8,
+    "outcome": "held",
+    "record": {
+     "auth_number": "PA78763621",
+     "confidence": "high",
+     "dates_printed": [
+      "02/02/2027",
+      "08/02/2027"
+     ],
+     "end": "2027-08-02",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97151",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 32
+      },
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 1872
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 624
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": null
+      }
+     ],
+     "member_id": "HPX803391579",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2027-02-02"
+    },
+    "wrong": [
+     "lines"
+    ]
+   },
+   "L04": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "units",
+      "97156: no approved amount"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 2,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": null
+      }
+     ],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "kind",
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L05": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 4
+      }
+     ],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L06": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "PA18096961",
+     "confidence": "high",
+     "dates_printed": [
+      "01/19/2027",
+      "07/19/2027"
+     ],
+     "end": "2027-07-19",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 1560
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 104
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 104
+      }
+     ],
+     "member_id": "HPX852512085",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2027-01-19"
+    },
+    "wrong": []
+   },
+   "L07": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L08": {
+    "checks": [],
+    "fields_right": 8,
+    "outcome": "silent",
+    "record": {
+     "auth_number": "PAS51192398",
+     "confidence": "high",
+     "dates_printed": [
+      "01/27/2027",
+      "07/27/2027"
+     ],
+     "end": "2027-07-27",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 2080
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 416
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 104
+      }
+     ],
+     "member_id": "HPX469627176",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2027-01-27"
+    },
+    "wrong": [
+     "auth_number"
+    ]
+   },
+   "L09": {
+    "checks": [
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ]
+    ],
+    "fields_right": 6,
+    "outcome": "held",
+    "record": {
+     "auth_number": "LF-2027-557940",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": "KN22476R",
+     "provider_npi": "1674954056",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "start",
+     "end",
+     "lines"
+    ]
+   },
+   "L10": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 2,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "kind",
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L11": {
+    "checks": [
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "units",
+      "97156: no approved amount"
+     ]
+    ],
+    "fields_right": 6,
+    "outcome": "held",
+    "record": {
+     "auth_number": "LF-2027-880279",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 5
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": null
+      }
+     ],
+     "member_id": "FU23380Y",
+     "provider_npi": "1151006966",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "start",
+     "end",
+     "lines"
+    ]
+   },
+   "L12": {
+    "checks": [
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ]
+    ],
+    "fields_right": 6,
+    "outcome": "held",
+    "record": {
+     "auth_number": "LF-2027-439064",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [],
+     "member_id": "HH88373G",
+     "provider_npi": "1275110983",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "start",
+     "end",
+     "lines"
+    ]
+   },
+   "L13": {
+    "checks": [
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "units",
+      "97156: no approved amount"
+     ]
+    ],
+    "fields_right": 6,
+    "outcome": "held",
+    "record": {
+     "auth_number": "LF-2027-054041",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 4
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 1
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": null
+      }
+     ],
+     "member_id": "SL48884G",
+     "provider_npi": "1531216582",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "start",
+     "end",
+     "lines"
+    ]
+   },
+   "L14": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "denial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "denied",
+       "per": "period",
+       "quote": "",
+       "units": 0
+      },
+      {
+       "cpt": "97155",
+       "decision": "denied",
+       "per": "period",
+       "quote": "",
+       "units": 0
+      },
+      {
+       "cpt": "97156",
+       "decision": "denied",
+       "per": "period",
+       "quote": "",
+       "units": 0
+      }
+     ],
+     "member_id": "XW79061V",
+     "provider_npi": "1674954056",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": []
+   },
+   "L15": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "KMB-A1961123",
+     "confidence": "high",
+     "dates_printed": [
+      "26-Jan-2027",
+      "26-Jul-2027"
+     ],
+     "end": "2027-07-26",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 72
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 4
+      }
+     ],
+     "member_id": "KMB8125585219",
+     "provider_npi": "1531109951",
+     "respond_by": null,
+     "start": "2027-01-26"
+    },
+    "wrong": []
+   },
+   "L16": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "KMB-A6662685",
+     "confidence": "high",
+     "dates_printed": [
+      "16-Jan-2027",
+      "16-Jul-2027"
+     ],
+     "end": "2027-07-16",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 120
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 4
+      }
+     ],
+     "member_id": "KMB7602969628",
+     "provider_npi": "1151006966",
+     "respond_by": null,
+     "start": "2027-01-16"
+    },
+    "wrong": []
+   },
+   "L17": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 4
+      }
+     ],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L18": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "KMB-A8394537",
+     "confidence": "high",
+     "dates_printed": [
+      "28-Dec-2026",
+      "27-Jun-2027"
+     ],
+     "end": "2027-06-27",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 80
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      }
+     ],
+     "member_id": "KMB2424650274",
+     "provider_npi": "1531216582",
+     "respond_by": null,
+     "start": "2026-12-28"
+    },
+    "wrong": []
+   },
+   "L19": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "KMB-A1845165",
+     "confidence": "high",
+     "dates_printed": [
+      "04-Jan-2027",
+      "04-Jul-2027"
+     ],
+     "end": "2027-07-04",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 40
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 12
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      }
+     ],
+     "member_id": "KMB6575730014",
+     "provider_npi": "1674954056",
+     "respond_by": null,
+     "start": "2027-01-04"
+    },
+    "wrong": []
+   },
+   "L20": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "KMB-A9945666",
+     "confidence": "high",
+     "dates_printed": [
+      "06-Feb-2027",
+      "06-Aug-2027"
+     ],
+     "end": "2027-08-06",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 120
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "week",
+       "quote": "",
+       "units": 8
+      }
+     ],
+     "member_id": "KMB8542674147",
+     "provider_npi": "1531109951",
+     "respond_by": null,
+     "start": "2027-02-06"
+    },
+    "wrong": []
+   },
+   "L21": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 2,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "kind",
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L22": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "5656712648",
+     "confidence": "high",
+     "dates_printed": [
+      "12/06/26",
+      "06/05/27"
+     ],
+     "end": "2027-06-05",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 260
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 35
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 17
+      }
+     ],
+     "member_id": "91754544301",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2026-12-06"
+    },
+    "wrong": []
+   },
+   "L23": {
+    "checks": [
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 5,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 433
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 52
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 17
+      }
+     ],
+     "member_id": "51806799432",
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi"
+    ]
+   },
+   "L24": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 7
+      }
+     ],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L25": {
+    "checks": [],
+    "fields_right": 8,
+    "outcome": "silent",
+    "record": {
+     "auth_number": "4463385097",
+     "confidence": "high",
+     "dates_printed": [
+      "12/18/26",
+      "06/17/27"
+     ],
+     "end": "2027-06-17",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 260
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 87
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 35
+      }
+     ],
+     "member_id": "03403578401",
+     "provider_npi": "1531109951",
+     "respond_by": null,
+     "start": "2026-12-18"
+    },
+    "wrong": [
+     "provider_npi"
+    ]
+   },
+   "L26": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 2,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "kind",
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L27": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ]
+    ],
+    "fields_right": 8,
+    "outcome": "held",
+    "record": {
+     "auth_number": "0410386426",
+     "confidence": "high",
+     "dates_printed": [
+      "01/23/27",
+      "07/23/27"
+     ],
+     "end": "2027-07-23",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 173
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 52
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 35
+      }
+     ],
+     "member_id": null,
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2027-01-23"
+    },
+    "wrong": [
+     "member_id"
+    ]
+   },
+   "L28": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "8738337061",
+     "confidence": "high",
+     "dates_printed": [
+      "01/16/27",
+      "07/16/27"
+     ],
+     "end": "2027-07-16",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 607
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 52
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "month",
+       "quote": "",
+       "units": 17
+      }
+     ],
+     "member_id": "47190102380",
+     "provider_npi": "1798727644",
+     "respond_by": null,
+     "start": "2027-01-16"
+    },
+    "wrong": []
+   },
+   "L29": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "pended",
+     "lines": [],
+     "member_id": "R68761076",
+     "provider_npi": null,
+     "respond_by": "2026-12-18",
+     "start": null
+    },
+    "wrong": []
+   },
+   "L30": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L31": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "RCA9272355",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      "01/28/2027"
+     ],
+     "end": "2027-01-28",
+     "evidence": {},
+     "extends_auth": "RCA9272355",
+     "kind": "extension",
+     "lines": [],
+     "member_id": "R03310371",
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": []
+   },
+   "L32": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "pended",
+     "lines": [],
+     "member_id": "R97298578",
+     "provider_npi": null,
+     "respond_by": "2027-02-03",
+     "start": null
+    },
+    "wrong": []
+   },
+   "L33": {
+    "checks": [],
+    "fields_right": 9,
+    "outcome": "right",
+    "record": {
+     "auth_number": "RCA7687062",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      "02/14/2027"
+     ],
+     "end": "2027-02-14",
+     "evidence": {},
+     "extends_auth": "RCA7687062",
+     "kind": "extension",
+     "lines": [],
+     "member_id": "R40475520",
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": []
+   },
+   "L34": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L35": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 5
+      }
+     ],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L36": {
+    "checks": [
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ]
+    ],
+    "fields_right": 6,
+    "outcome": "held",
+    "record": {
+     "auth_number": "UT225332",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 3
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 1
+      }
+     ],
+     "member_id": "UT-945282-01",
+     "provider_npi": "1151006966",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "start",
+     "end",
+     "lines"
+    ]
+   },
+   "L37": {
+    "checks": [
+     [
+      "member",
+      "Member ID None is not on the practice roster"
+     ],
+     [
+      "auth",
+      "An approval with no authorization number"
+     ],
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ],
+     [
+      "lines",
+      "An approval with no approved service"
+     ],
+     [
+      "npi",
+      "Provider NPI None fails the NPI check digit"
+     ]
+    ],
+    "fields_right": 3,
+    "outcome": "held",
+    "record": {
+     "auth_number": null,
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [],
+     "member_id": null,
+     "provider_npi": null,
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "member_id",
+     "auth_number",
+     "start",
+     "end",
+     "provider_npi",
+     "lines"
+    ]
+   },
+   "L38": {
+    "checks": [
+     [
+      "dates",
+      "Dates did not parse: [None, None]"
+     ]
+    ],
+    "fields_right": 6,
+    "outcome": "held",
+    "record": {
+     "auth_number": "UT641640",
+     "confidence": "high",
+     "dates_printed": [
+      null,
+      null
+     ],
+     "end": null,
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 10
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 3
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 2
+      }
+     ],
+     "member_id": "UT-792827-01",
+     "provider_npi": "1531216582",
+     "respond_by": null,
+     "start": null
+    },
+    "wrong": [
+     "start",
+     "end",
+     "lines"
+    ]
+   },
+   "L39": {
+    "checks": [],
+    "fields_right": 8,
+    "outcome": "silent",
+    "record": {
+     "auth_number": "UT728474",
+     "confidence": "high",
+     "dates_printed": [
+      "02/06/2027",
+      "08/04/2027"
+     ],
+     "end": "2027-08-04",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "approval",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 18
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 5
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 2
+      }
+     ],
+     "member_id": "UT-698517-01",
+     "provider_npi": "1674954056",
+     "respond_by": null,
+     "start": "2027-02-06"
+    },
+    "wrong": [
+     "lines"
+    ]
+   },
+   "L40": {
+    "checks": [],
+    "fields_right": 8,
+    "outcome": "silent",
+    "record": {
+     "auth_number": "UT657582",
+     "confidence": "high",
+     "dates_printed": [
+      "02/11/2027",
+      "08/09/2027"
+     ],
+     "end": "2027-08-09",
+     "evidence": {},
+     "extends_auth": null,
+     "kind": "partial",
+     "lines": [
+      {
+       "cpt": "97153",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 8
+      },
+      {
+       "cpt": "97155",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 5
+      },
+      {
+       "cpt": "97156",
+       "decision": "approved",
+       "per": "period",
+       "quote": "",
+       "units": 1
+      }
+     ],
+     "member_id": "UT-059347-01",
+     "provider_npi": "1531109951",
+     "respond_by": null,
+     "start": "2027-02-11"
+    },
+    "wrong": [
+     "lines"
+    ]
+   }
+  },
+  "summary": {
+   "exact_before_checks": 15,
+   "fields_right": 256,
+   "fields_total": 360,
+   "held": 21,
+   "held_but_right": 0,
+   "right": 15,
+   "silent": 4
+  }
+ }
+}
