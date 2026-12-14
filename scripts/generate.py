@@ -313,7 +313,7 @@ with open(ROOT / "data" / "requests_SYNTHETIC.csv", "w", newline="") as f:
     w.writerow(["patient_id", "cpt", "requested_hours_per_week", "scheduled_hours_per_week"])
     for pid, req in requests.items():
         for code, h in req.items():
-            # the schedule in the practice system usually matches the plan; a few kids were scheduled ahead of approval
+            # the invented schedule books exactly what the treatment plan requested, so any cut shows up as hours above approval
             w.writerow([pid, code, h, h])
 with open(ROOT / "data" / "existing_auths_SYNTHETIC.csv", "w", newline="") as f:
     w = csv.DictWriter(f, fieldnames=["auth_number", "patient_id", "payer", "start", "end"])

@@ -1,18 +1,18 @@
 [
  {
   "rule": "An extension keeps its authorization number. When the letter names only the authorization being extended, the record takes that number.",
-  "from": "Dev pass: one extension letter came back with the number only under 'extends', and it would have reached the calendar without an authorization number. Fixed in the code that builds the record, not in the prompt."
+  "from": "Run 1: one extension letter came back with the number only under 'extends', and it would have reached the calendar without an authorization number. The fix is in the code that builds the record."
  },
  {
-  "rule": "A member ID or NPI read from a faxed page is never trusted on its own. It must match the practice roster and pass the NPI check digit.",
-  "from": "Dev pass: faxed pages produced single-digit misreads in member IDs and NPIs (a 2 read as 7, a 4 read as 9). Every one failed the roster or check-digit test and was held."
+  "rule": "A member ID or NPI read from a faxed page is never trusted on its own. It must match the practice roster and pass the NPI check digit. Authorization numbers have no such check yet, so they lean on the quote check.",
+  "from": "Run 1: faxed pages produced single-digit misreads in member IDs, NPIs and authorization numbers. The roster and check-digit tests caught the member IDs and NPIs. The misread authorization numbers were held because another check on the same letter failed."
  },
  {
   "rule": "If the reader marks its own answer low confidence, the letter goes to a person even when every other check passes.",
-  "from": "Dev pass: every letter Claude marked low confidence had at least one wrong field."
+  "from": "In runs 1 and 2 every low-confidence letter had a wrong field. In run 3, 6 of 8 did."
  },
  {
-  "rule": "On faxed pages the quote check runs against Tesseract text, which garbles faxes, so some right readings get held too. Those take a person a minute. The check stays on because on one faxed letter it was the only check that caught a misread end date.",
-  "from": "Dev pass: 3 faxed letters were read correctly and still held because Tesseract could not find the quoted words."
+  "rule": "On faxed pages the quote check runs against Tesseract text, which garbles faxes, so every faxed letter is held, including ones read right. Those take a person a minute. The check stays on because on one faxed letter it was the only check that caught a misread end date. A better text layer for faxes is the next fix.",
+  "from": "All three runs: every faxed letter was held, and 2 to 4 of them were read right."
  }
 ]

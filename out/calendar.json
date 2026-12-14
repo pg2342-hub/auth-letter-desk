@@ -483,13 +483,7 @@
    "end": "2027-07-24",
    "kind": "approval",
    "name": "Owen Mbeki",
-   "over_schedule": [
-    {
-     "approved_h_wk": 1.85,
-     "cpt": "97156",
-     "scheduled_h_wk": 2.0
-    }
-   ],
+   "over_schedule": [],
    "patient_id": "P111",
    "payer": "Lantern Family Health",
    "reauth_due": "2027-06-24",
@@ -532,6 +526,23 @@
    "doc_id": "L14",
    "kind": "denial",
    "name": "Nora Rios",
+   "over_schedule": [
+    {
+     "approved_h_wk": 0.0,
+     "cpt": "97153",
+     "scheduled_h_wk": 20.0
+    },
+    {
+     "approved_h_wk": 0.0,
+     "cpt": "97155",
+     "scheduled_h_wk": 5.0
+    },
+    {
+     "approved_h_wk": 0.0,
+     "cpt": "97156",
+     "scheduled_h_wk": 1.0
+    }
+   ],
    "patient_id": "P114",
    "payer": "Lantern Family Health",
    "respond_by": null,
@@ -689,6 +700,7 @@
    "doc_id": "L29",
    "kind": "pended",
    "name": "Noah Doyle",
+   "over_schedule": [],
    "patient_id": "P129",
    "payer": "Riverbend Care Alliance",
    "respond_by": "2026-12-18",
@@ -711,6 +723,7 @@
    "doc_id": "L32",
    "kind": "pended",
    "name": "Maya Castillo",
+   "over_schedule": [],
    "patient_id": "P132",
    "payer": "Riverbend Care Alliance",
    "respond_by": "2027-02-03",

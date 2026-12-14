@@ -34,7 +34,9 @@ Same 40 letters, same checks, gate = no wrong record reaches the calendar.
 | Claude, run 2 | 28 | 12 | 0 |
 | Claude, run 3 | 28 | 12 | 0 |
 
-All 12 held letters were faxed pages. In most of them a check caught a real misread, like a digit in a member ID or NPI or an end date. The rest were read right but couldn't be confirmed. Across all three runs, Claude cost $1.52 for 120 letter reads through the Batches API. On the calendar, 9 children are scheduled above what their payer approved, 40.2 hours a week in all, and 2 reauthorization requests are due within 45 days.
+All 28 clean and scanned letters went through right on every run, and all 12 faxed letters were held. The quote check holds every fax, because Tesseract can't read a fax well enough to confirm the quoted words. In 8 to 10 of the 12 a real misread was caught, like a digit in a member ID, NPI or authorization number, or an end date. On one letter the quote check was the only check that caught the misread. The prompt and code fixes were made after run 1 on these same 40 letters, so the results are tuned on the letters they report. Across all three runs, Claude cost $1.52 for 120 letter reads through the Batches API.
+
+The invented schedule books exactly what each treatment plan requested, so every cut shows up as hours above approval. On the calendar, 8 children on partial approvals are scheduled for 40 hours a week more than their payers approved, one child with a denied request is still scheduled for 26 hours a week, and 2 reauthorization requests are due within 45 days. The baseline returns no quotes, so the quote check never fires on it. Its 4 wrong records were all clean or scanned letters.
 
 ## Data
 
@@ -59,7 +61,7 @@ python scripts/generate.py      # practice, requests, truth
 python scripts/letters.py       # letter HTML
 python scripts/render.py        # page images, clean / scan / fax
 python scripts/ocr.py           # Tesseract text and word boxes
-python scripts/read.py --runs 1 # Claude via the Message Batches API (needs ANTHROPIC_API_KEY)
+python scripts/read.py --runs 3 # Claude via the Message Batches API (needs ANTHROPIC_API_KEY)
 python scripts/assemble.py      # score every reader against the truth
 python scripts/build_page.py    # docs/index.html
 python -m pytest -q tests

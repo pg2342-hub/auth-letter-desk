@@ -308,6 +308,12 @@ def calendar(records, ctx):
             old = ctx["existing"].get(rec["extends_auth"])
             start, end = old["start"], rec["end"]
         else:
+            over = []
+            if rec["kind"] == "denial":
+                reqs = ctx["requests"].get(pt["patient_id"], {})
+                over = [
+                    {"cpt": c, "scheduled_h_wk": r["scheduled"], "approved_h_wk": 0.0} for c, r in sorted(reqs.items())
+                ]
             rows.append(
                 {
                     "doc_id": doc_id,
@@ -317,6 +323,7 @@ def calendar(records, ctx):
                     "payer": payer,
                     "kind": rec["kind"],
                     "respond_by": rec.get("respond_by"),
+                    "over_schedule": over,
                 }
             )
             continue
@@ -333,7 +340,7 @@ def calendar(records, ctx):
             per_week = {"week": ln["units"] / 4, "month": ln["units"] / 4 * 12 / 52, "period": ln["units"] / 4 / weeks}[
                 ln["per"]
             ]
-            if req["scheduled"] > per_week + 0.05:
+            if req["scheduled"] > per_week + 0.25:  # a month is 52/12 weeks; ignore that rounding
                 over.append({"cpt": ln["cpt"], "scheduled_h_wk": req["scheduled"], "approved_h_wk": round(per_week, 2)})
         rows.append(
             {

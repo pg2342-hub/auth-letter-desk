@@ -177,7 +177,7 @@ td.bad{background:rgb(27 26 23/.06);box-shadow:inset 3px 0 0 var(--ink);padding-
 <div class="layout">
 <div class="content">
   <h2 id="calendar">The reauthorization calendar</h2>
-  <p class="point">Every record that passed its checks lands here: the authorization period, the day the reauthorization request is due (each payer's lead time is a setting), and every child whose schedule books more hours than the payer approved. A cut on a partial approval rarely makes it back into the schedule, and those hours go unpaid.</p>
+  <p class="point">Every record that passed its checks lands here: the authorization period, the day the reauthorization request is due (each payer's lead time is a setting), and every child whose schedule books more hours than the payer approved. In this invented practice the schedule books what each treatment plan requested, so every cut or denial shows up here as hours the payer will not pay for until someone changes the schedule.</p>
   <div class="seg" role="radiogroup" aria-label="Show" id="calfilter"></div>
   <div id="calwrap" class="calwrap"></div>
   <p class="note" id="calnote"></p>
@@ -187,7 +187,7 @@ td.bad{background:rgb(27 26 23/.06);box-shadow:inset 3px 0 0 var(--ink);padding-
   <div class="scroll"><table class="t" id="held"><thead><tr><th>Letter</th><th>Child</th><th>Why it was held</th><th>Reader was</th></tr></thead><tbody></tbody></table></div>
 
   <h2 id="playbook">Playbook rules from the test runs</h2>
-  <p class="point">Each rule came from a letter the desk got wrong while it was being built. They live in the prompt or in the checks, so the next person who onboards a payer starts with them.</p>
+  <p class="point">These rules came from the first Claude run on these same 40 letters, so the results above were tuned on the letters they report. They are written down so the next person who onboards a payer starts with them.</p>
   <ol class="play" id="play"></ol>
 
   <h2 id="how">How it works</h2>
@@ -207,7 +207,9 @@ python scripts/letters.py
 python scripts/render.py
 python scripts/ocr.py
 python scripts/read.py --runs 3
-python scripts/assemble.py</pre></div>
+python scripts/assemble.py
+python scripts/build_page.py
+python -m pytest -q tests</pre></div>
   <div><a class="pill" href="https://github.com/pg2342-hub/auth-letter-desk">Code on GitHub</a></div>
 </aside>
 </div>
@@ -216,10 +218,10 @@ python scripts/assemble.py</pre></div>
 const D=/*DATA*/null;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const NAMES={baseline:['Tesseract and rules','Text from Tesseract, read with regular expressions'],run1:['Claude, run 1','Page images, read by Claude; code converts and checks'],run2:['Claude, run 2','Same letters, same prompt'],run3:['Claude, run 3','Same letters, same prompt']};
+const NAMES={baseline:['Tesseract and rules','Text from Tesseract, read with regular expressions. It gives no quotes, so the quote check never fires on it'],run1:['Claude, run 1','Page images, read by Claude; code converts and checks'],run2:['Claude, run 2','Same letters, same prompt'],run3:['Claude, run 3','Same letters, same prompt']};
 const OUT={right:'pass',held:'fail',silent:'crit'};
 const fmt=iso=>{if(!iso)return '';const [y,m,d]=iso.split('-');return `${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]} ${+d}, ${y}`};
-let cur=D.letters.find(l=>l.readers[D.main].outcome!=='right'&&l.scan==='fax')||D.letters[0], page=0, edits={};
+let cur=D.letters.find(l=>l.readers[D.main].outcome!=='right'&&l.scan==='fax')||D.letters[0], page=0;
 
 function rows(){
  const order=['baseline',...D.runs];
@@ -243,11 +245,11 @@ function render(){
  const f=(label,key,val)=>`<tr data-f="${key}"><th>${label}</th><td class="${rd.wrong.includes(key)?'bad':''}">${esc(val)||'<span class="dim">not printed</span>'}</td></tr>`;
  let html=`<div class="rhead"><div><b>${esc(cur.payer)}</b><span>${esc(cur.child)} · ${esc(cur.site)}</span></div><span class="gate ${st[1]}">${st[0]}</span></div>`;
  if(!R){html+=`<p class="note">No answer for this letter.</p>`}else{
- html+=`<table class="kv">${f('Letter type','kind',R.kind)}${f('Member ID','member_id',R.member_id)}${f('Authorization','auth_number',R.auth_number)}${R.extends_auth?f('Extends','extends_auth',R.extends_auth):''}${f('Starts','start',fmt(R.start))}${f('Ends','end',fmt(edits[cur.id]?.end||R.end))}${f('Servicing NPI','provider_npi',R.provider_npi)}${R.respond_by?f('Respond by','respond_by',fmt(R.respond_by)):''}</table>`;
+ html+=`<table class="kv">${f('Letter type','kind',R.kind)}${f('Member ID','member_id',R.member_id)}${f('Authorization','auth_number',R.auth_number)}${R.extends_auth?f('Extends','extends_auth',R.extends_auth):''}${f('Starts','start',fmt(R.start))}${f('Ends','end',fmt(R.end))}${f('Servicing NPI','provider_npi',R.provider_npi)}${R.respond_by?f('Respond by','respond_by',fmt(R.respond_by)):''}</table>`;
  if(R.lines.length){html+=`<table class="lines"><thead><tr><th>Code</th><th>Decision</th><th>Units</th><th>Per</th></tr></thead><tbody>${R.lines.map(l=>`<tr data-f="${l.cpt}"><td class="n">${esc(l.cpt)}</td><td>${l.decision}</td><td class="n">${l.decision==='approved'?(l.units??'').toLocaleString():'0'}</td><td>${l.decision==='approved'?l.per:''}</td></tr>`).join('')}</tbody></table>`;}
  if(rd.wrong.includes('lines'))html+=`<p class="flag">At least one service line differs from the letter.</p>`;}
  html+=`<h3>Checks</h3>`+(rd.checks.length?`<ul class="checks">${rd.checks.map(c=>`<li><span class="tag">${esc(c[0])}</span> ${esc(c[1])}</li>`).join('')}</ul>`:`<p class="ok">All checks passed.</p>`);
- const b=cur.readers.baseline;html+=`<p class="cmp">Tesseract and rules on this letter: <b>${{right:'right',held:'held',silent:'wrong and released'}[b.outcome]}</b>${b.wrong.length?` (wrong: ${b.wrong.map(esc).join(', ')})`:''}.</p>`;
+ const W={right:'right',held:'held',silent:'wrong and released'};html+=`<p class="cmp">The record above is ${esc(NAMES[D.main][0])}'s reading. On this letter: ${['baseline',...D.runs].map(k=>{const x=cur.readers[k];return `${esc(NAMES[k][0])} <b>${W[x.outcome]}</b>${x.wrong.length?` (wrong: ${x.wrong.map(esc).join(', ')})`:''}`}).join('; ')}.</p>`;
  html+=`<div class="pn"><button type="button" id="prev">Previous letter</button><button type="button" id="next">Next letter</button></div>`;
  $('#rec').innerHTML=html;
  const i=D.letters.indexOf(cur);$('#prev').onclick=()=>open(D.letters[(i+39)%40].id);$('#next').onclick=()=>open(D.letters[(i+1)%40].id);
@@ -271,26 +273,26 @@ function calendar(){
  const x=d=>L+RW*((new Date(d)-t0)/(t1-t0));
  const H=top+show.length*rh+10;const HV=H+14;
  let s=`<svg viewBox="0 0 ${W} ${HV}" class="cal" role="img" aria-label="Authorization periods and reauthorization due dates">`;
- for(let m=0;m<=16;m++){const d=new Date(2026,5+m,1);const xx=x(d);s+=`<line x1="${xx}" y1="${top-6}" x2="${xx}" y2="${H-6}" class="grid"/>`;if(m%2===0)s+=`<text x="${xx+2}" y="${top-12}" class="ax">${d.toLocaleString('en-US',{month:'short'})} ${String(d.getFullYear()).slice(2)}</text>`;}
+ for(let m=0;m<=16;m++){const d=new Date(2026,5+m,1);const xx=x(d);s+=`<line x1="${xx}" y1="${top-6}" x2="${xx}" y2="${H-6}" class="grid"/>`;if(m%2===0)s+=`<text x="${xx+2}" y="${top-12}" class="ax">${d.toLocaleString('en-US',{month:'short'})} ’${String(d.getFullYear()).slice(2)}</text>`;}
  const xa=x(asOf);s+=`<line x1="${xa}" y1="${top-18}" x2="${xa}" y2="${H-4}" class="asof"/><text x="${xa+4}" y="${H+8}" class="ax b">Today, ${fmt(D.as_of)}</text>`;
  show.forEach((r,i)=>{const y=top+i*rh;
   s+=`<g class="crow" data-id="${r.doc_id}" tabindex="0"><text x="0" y="${y+16}" class="nm">${esc(r.name)}</text>`;
-  if(r.start){const e=edits[r.doc_id]?.end||r.end;s+=`<rect x="${x(r.start)}" y="${y+5}" width="${Math.max(2,x(e)-x(r.start))}" height="14" rx="3" class="bar ${over(r)?'over':''}"/>`;
+  if(r.start){const e=r.end;s+=`<rect x="${x(r.start)}" y="${y+5}" width="${Math.max(2,x(e)-x(r.start))}" height="14" rx="3" class="bar ${over(r)?'over':''}"/>`;
    const due=r.reauth_due;s+=`<line x1="${x(due)}" y1="${y+2}" x2="${x(due)}" y2="${y+22}" class="due"/>`;}
   else if(r.respond_by){s+=`<circle cx="${x(r.respond_by)}" cy="${y+12}" r="5" class="pend"/><text x="${x(r.respond_by)+9}" y="${y+16}" class="ax">${r.kind==='pended'?'info due':'denied'}</text>`}
-  else{s+=`<text x="${L}" y="${y+16}" class="ax">${r.kind}</text>`}
+  else{const sh=(r.over_schedule||[]).reduce((a,v)=>a+v.scheduled_h_wk,0);s+=`<text x="${L}" y="${y+16}" class="ax">${r.kind==='denial'&&sh?`denied, still scheduled ${sh} hours a week`:r.kind}</text>`}
   s+=`</g>`;});
  s+=`</svg>`;
  $('#calwrap').innerHTML=s+`<div class="calkey"><span><i class="k bar"></i>Authorized period</span><span><i class="k bar over"></i>Schedule books more than approved</span><span><i class="k due"></i>Reauth request due</span><span><i class="k pend"></i>Information due on a pended request</span></div>`;
  document.querySelectorAll('.crow').forEach(g=>g.addEventListener('click',()=>{open(g.dataset.id);document.querySelector('.desk').scrollIntoView({behavior:'smooth'})}));
  const o=rows.filter(over), hrs=o.reduce((a,r)=>a+r.over_schedule.reduce((b,v)=>b+(v.scheduled_h_wk-v.approved_h_wk),0),0);
- $('#calnote').innerHTML=`${rows.filter(due45).length} reauthorization requests are due in the next 45 days. ${o.length} children are scheduled above what their payer approved, ${hrs.toFixed(1)} hours a week in all. Select a row to open its letter.`;
+ $('#calnote').innerHTML=`${rows.filter(due45).length} reauthorization requests are due in the next 45 days. ${o.length} children are scheduled for more than their payer approved, ${hrs.toFixed(1)} hours a week in all${rows.some(r=>r.kind==='denial'&&over(r))?', including one whose request was denied':''}. Select a row to open its letter.`;
 }
 function sumChecks(cs){const q=cs.filter(c=>c[0]==='quote').length;const rest=cs.filter(c=>c[0]!=='quote').map(c=>c[1]);if(q)rest.push(`${q} quoted ${q===1?'field':'fields'} not found in the page text`);return rest;}
 function queue(){
  const held=D.letters.filter(l=>l.readers[D.main].outcome==='held');
  const right=held.filter(l=>!l.readers[D.main].wrong.length).length;
- $('#queuelead').textContent=`${held.length} of 40 letters were held. In ${right} of them the reading was right and a check could not confirm it, mostly quoted words that Tesseract could not find on a faxed page; the other ${held.length-right} had a real misread that a check caught. A person confirms each against the page in a minute or two.`;
+ $('#queuelead').textContent=`${held.length} of 40 letters were held. Every one is a faxed page. The quote check holds every fax, because Tesseract cannot read a fax well enough to confirm the quoted words. In ${held.length-right} of them the reading had a real misread, and in ${right} the reading was right and only the quote check held it. All 28 clean and scanned letters went through right. A person confirms each held letter against the page in a minute or two.`;
  $('#held tbody').innerHTML=held.map(l=>`<tr><td class="n"><a href="#" data-id="${l.id}">${l.id}</a></td><td>${esc(l.child)}<div class="ch">${esc(l.payer)}, ${l.scan}</div></td><td>${sumChecks(l.readers[D.main].checks).map(esc).join('<br>')}</td><td>${l.readers[D.main].wrong.length?'wrong on '+l.readers[D.main].wrong.map(esc).join(', '):'right'}</td></tr>`).join('');
  document.querySelectorAll('#held a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.id);document.querySelector('.desk').scrollIntoView({behavior:'smooth'})}));
 }
