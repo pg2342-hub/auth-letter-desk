@@ -1,6 +1,6 @@
 """Build docs/index.html and docs/data/desk.json from out/results.json and out/calendar.json.
 
-    python scripts/build_page.py && python scripts/demo_chrome.py docs/index.html --repo auth-letter-desk
+python scripts/build_page.py && python scripts/demo_chrome.py docs/index.html --repo auth-letter-desk
 """
 
 import json
@@ -63,7 +63,23 @@ def main():
                     }
                     for k in res
                 },
-                "record": {kk: rec.get(kk) for kk in ("kind", "member_id", "auth_number", "extends_auth", "start", "end", "provider_npi", "respond_by", "lines", "confidence")} if rec else None,
+                "record": {
+                    kk: rec.get(kk)
+                    for kk in (
+                        "kind",
+                        "member_id",
+                        "auth_number",
+                        "extends_auth",
+                        "start",
+                        "end",
+                        "provider_npi",
+                        "respond_by",
+                        "lines",
+                        "confidence",
+                    )
+                }
+                if rec
+                else None,
                 "marks": marks,
             }
         )

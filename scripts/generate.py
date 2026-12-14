@@ -22,7 +22,11 @@ R = random.Random(20261214)
 FIRST = "Mason Ava Liam Sofia Noah Isla Ethan Maya Lucas Zoe Owen Leah Caleb Nora Elijah Ruby Mateo Ivy Julian Hazel Aiden Clara Levi Eden".split()
 LAST = "Okafor Brennan Castillo Weiss Nakamura Doyle Haddad Lindqvist Moreau Petrov Achebe Quinlan Ferreira Kowalczyk Abernathy Tanaka Delgado Osei Halloran Rios Varga Lund Mbeki Sorensen".split()
 SITES = ["Brooklyn", "Queens", "Yonkers"]
-PRACTICE = {"name": "Northbrook Behavioral Partners", "npi": None, "addr": "410 Atlantic Avenue, Suite 3, Brooklyn, NY 11217"}
+PRACTICE = {
+    "name": "Northbrook Behavioral Partners",
+    "npi": None,
+    "addr": "410 Atlantic Avenue, Suite 3, Brooklyn, NY 11217",
+}
 BCBAS = ["Dana Whitfield, BCBA", "Marcus Ilunga, BCBA", "Priya Raman, BCBA-D", "Tom Alvarez, BCBA", "Grace Holm, BCBA"]
 
 
@@ -49,7 +53,11 @@ def member_id(payer):
     if s == "HPHP":
         return "HPX" + "".join(R.choice("0123456789") for _ in range(9))
     if s == "LFH":
-        return "".join(R.choice("ABCDEFGHJKLMNPRSTUVWXYZ") for _ in range(2)) + "".join(R.choice("0123456789") for _ in range(5)) + R.choice("ABCDEFGHJKLMNPRSTUVWXYZ")
+        return (
+            "".join(R.choice("ABCDEFGHJKLMNPRSTUVWXYZ") for _ in range(2))
+            + "".join(R.choice("0123456789") for _ in range(5))
+            + R.choice("ABCDEFGHJKLMNPRSTUVWXYZ")
+        )
     if s == "KMB":
         return "KMB" + "".join(R.choice("0123456789") for _ in range(10))
     if s == "SBH":
@@ -62,18 +70,71 @@ def member_id(payer):
 def auth_no(payer):
     s = C.PAYERS[payer]["short"]
     d = "".join(R.choice("0123456789") for _ in range(8))
-    return {"HPHP": f"PA{d}", "LFH": f"LF-2027-{d[:6]}", "KMB": f"KMB-A{d[:7]}", "SBH": f"{d}{R.randint(10, 99)}", "RCA": f"RCA{d[:7]}", "UTHF": f"UT{d[:6]}"}[s]
+    return {
+        "HPHP": f"PA{d}",
+        "LFH": f"LF-2027-{d[:6]}",
+        "KMB": f"KMB-A{d[:7]}",
+        "SBH": f"{d}{R.randint(10, 99)}",
+        "RCA": f"RCA{d[:7]}",
+        "UTHF": f"UT{d[:6]}",
+    }[s]
 
 
 # ---------------------------------------------------------------- letter plan
 # Each payer's letters: (kind, twist). Twists are the things that trip a reader up.
 PLAN = {
-    "Harbor Point Health Plan": [("approval", ""), ("partial", "cut_rbt"), ("approval", "add_assess"), ("partial", "cut_rbt_deny_fam"), ("approval", ""), ("partial", "cut_bcba"), ("approval", "hours_in_parens"), ("approval", "")],
-    "Lantern Family Health": [("approval", "names_only"), ("partial", "requested_sentence"), ("approval", "fam_monthly"), ("partial", "names_only"), ("approval", ""), ("denial", "")],
-    "Keystone Mutual Benefits": [("approval", "replaces"), ("partial", "cut_rbt"), ("approval", ""), ("approval", "replaces"), ("partial", "cut_rbt"), ("approval", ""), ("partial", "cut_bcba")],
-    "Sentinel Behavioral Health": [("approval", ""), ("partial", "cut_rbt"), ("approval", ""), ("approval", ""), ("partial", "deny_fam"), ("approval", ""), ("approval", "")],
-    "Riverbend Care Alliance": [("pended", ""), ("approval", ""), ("extension", ""), ("pended", ""), ("extension", ""), ("approval", "")],
-    "Union Trades Health Fund": [("approval", "duration_only"), ("partial", "duration_only"), ("approval", ""), ("approval", "duration_only"), ("approval", ""), ("partial", "cut_rbt")],
+    "Harbor Point Health Plan": [
+        ("approval", ""),
+        ("partial", "cut_rbt"),
+        ("approval", "add_assess"),
+        ("partial", "cut_rbt_deny_fam"),
+        ("approval", ""),
+        ("partial", "cut_bcba"),
+        ("approval", "hours_in_parens"),
+        ("approval", ""),
+    ],
+    "Lantern Family Health": [
+        ("approval", "names_only"),
+        ("partial", "requested_sentence"),
+        ("approval", "fam_monthly"),
+        ("partial", "names_only"),
+        ("approval", ""),
+        ("denial", ""),
+    ],
+    "Keystone Mutual Benefits": [
+        ("approval", "replaces"),
+        ("partial", "cut_rbt"),
+        ("approval", ""),
+        ("approval", "replaces"),
+        ("partial", "cut_rbt"),
+        ("approval", ""),
+        ("partial", "cut_bcba"),
+    ],
+    "Sentinel Behavioral Health": [
+        ("approval", ""),
+        ("partial", "cut_rbt"),
+        ("approval", ""),
+        ("approval", ""),
+        ("partial", "deny_fam"),
+        ("approval", ""),
+        ("approval", ""),
+    ],
+    "Riverbend Care Alliance": [
+        ("pended", ""),
+        ("approval", ""),
+        ("extension", ""),
+        ("pended", ""),
+        ("extension", ""),
+        ("approval", ""),
+    ],
+    "Union Trades Health Fund": [
+        ("approval", "duration_only"),
+        ("partial", "duration_only"),
+        ("approval", ""),
+        ("approval", "duration_only"),
+        ("approval", ""),
+        ("partial", "cut_rbt"),
+    ],
 }
 # ---------------------------------------------------------------- the practice
 # One child per letter: 40 children across three sites, each with the payer whose letter they get.
@@ -143,7 +204,15 @@ for payer, plan in PLAN.items():
             old = auth_no(payer)
             old_start = date(2026, 6, 1) + timedelta(days=R.randint(0, 30))
             old_end = old_start + timedelta(days=181)
-            existing.append({"auth_number": old, "patient_id": p["patient_id"], "payer": payer, "start": old_start.isoformat(), "end": old_end.isoformat()})
+            existing.append(
+                {
+                    "auth_number": old,
+                    "patient_id": p["patient_id"],
+                    "payer": payer,
+                    "start": old_start.isoformat(),
+                    "end": old_end.isoformat(),
+                }
+            )
             t["extends_auth"] = old
             t["auth_number"] = old
             t["start"] = old_start.isoformat()
@@ -152,7 +221,9 @@ for payer, plan in PLAN.items():
         else:
             t["auth_number"] = auth_no(payer)
             t["start"], t["end"] = start.isoformat(), end.isoformat()
-            per = {"HPHP": "period", "LFH": "week", "KMB": "week", "SBH": "month", "RCA": "week", "UTHF": "period"}[C.PAYERS[payer]["short"]]
+            per = {"HPHP": "period", "LFH": "week", "KMB": "week", "SBH": "month", "RCA": "week", "UTHF": "period"}[
+                C.PAYERS[payer]["short"]
+            ]
             weeks = 26
             lines = []
             for code, hrs in req.items():
@@ -165,12 +236,17 @@ for payer, plan in PLAN.items():
                     app_h = max(1, hrs - 2)
                 if code == "97156" and twist in ("cut_rbt_deny_fam", "deny_fam"):
                     decision = "denied"
-                if kind == "partial" and twist in ("requested_sentence", "names_only", "duration_only") and code == "97153":
+                if (
+                    kind == "partial"
+                    and twist in ("requested_sentence", "names_only", "duration_only")
+                    and code == "97153"
+                ):
                     app_h = max(8, hrs - 5)
                 line_per = per
                 if code == "97156" and twist == "fam_monthly":
                     line_per = "month"
                     app_h = req_h = hrs * 4  # hours per month
+
                 def units(h, pp, code=code):
                     if pp == "week":
                         return h * 4
@@ -178,19 +254,51 @@ for payer, plan in PLAN.items():
                         # Sentinel writes monthly units from weekly hours (52 weeks / 12 months); Lantern's family line is already hours per month
                         return h * 4 if (code == "97156" and twist == "fam_monthly") else round(h * 52 / 12 * 4)
                     return h * 4 * weeks
-                lines.append({"cpt": code, "decision": decision, "units": 0 if decision == "denied" else units(app_h, line_per), "per": line_per, "req_units": units(req_h, line_per), "app_hours": app_h, "req_hours": req_h})
+
+                lines.append(
+                    {
+                        "cpt": code,
+                        "decision": decision,
+                        "units": 0 if decision == "denied" else units(app_h, line_per),
+                        "per": line_per,
+                        "req_units": units(req_h, line_per),
+                        "app_hours": app_h,
+                        "req_hours": req_h,
+                    }
+                )
             if twist == "add_assess":
-                lines.insert(0, {"cpt": "97151", "decision": "approved", "units": 32, "per": "period", "req_units": 32, "app_hours": 8, "req_hours": 8})
+                lines.insert(
+                    0,
+                    {
+                        "cpt": "97151",
+                        "decision": "approved",
+                        "units": 32,
+                        "per": "period",
+                        "req_units": 32,
+                        "app_hours": 8,
+                        "req_hours": 8,
+                    },
+                )
             t["lines"] = lines
             if twist == "replaces":
                 old = auth_no(payer)
-                existing.append({"auth_number": old, "patient_id": p["patient_id"], "payer": payer, "start": (start - timedelta(days=182)).isoformat(), "end": (start - timedelta(days=1)).isoformat()})
+                existing.append(
+                    {
+                        "auth_number": old,
+                        "patient_id": p["patient_id"],
+                        "payer": payer,
+                        "start": (start - timedelta(days=182)).isoformat(),
+                        "end": (start - timedelta(days=1)).isoformat(),
+                    }
+                )
                 t["replaces"] = old
         if kind == "denial":  # a denial letter prints no authorization number or dates
             t["auth_number"], t["start"], t["end"] = None, None, None
         if kind in ("pended", "extension"):  # neither letter prints a provider NPI or service lines
             t["provider_npi"] = None
-        if kind == "extension":  # the letter gives the new end date only; the start is on the authorization already on file
+        if (
+            kind == "extension"
+        ):  # the letter gives the new end date only; the start is on the authorization already on file
             t["start"] = None
         letters.append(t)
 

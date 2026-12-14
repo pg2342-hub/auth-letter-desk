@@ -32,7 +32,10 @@ async def shoot(files):
 
 
 def font(size):
-    for p in ("/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf", "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf"):
+    for p in (
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Bold.ttf",
+    ):
         if Path(p).exists():
             return ImageFont.truetype(p, size)
     return ImageFont.load_default()
@@ -54,7 +57,12 @@ def degrade(img, level, rnd, doc, page, date_text):
     for _ in range(1400):
         x, y = rnd.randrange(W), rnd.randrange(H)
         dr.point((x, y), fill=0)
-    dr.text((30, 8), f"{date_text} 09:{rnd.randint(10, 59)}  FROM:PAYER UM  TO:12125550188   P.{page:03d}", fill=0, font=font(17))
+    dr.text(
+        (30, 8),
+        f"{date_text} 09:{rnd.randint(10, 59)}  FROM:PAYER UM  TO:12125550188   P.{page:03d}",
+        fill=0,
+        font=font(17),
+    )
     if page == 1 or rnd.random() < 0.5:
         stamp = Image.new("L", (300, 90), 255)
         sd = ImageDraw.Draw(stamp)

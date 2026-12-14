@@ -27,7 +27,14 @@ def read(text):
     tok = r"([A-Z0-9-]*\d[A-Z0-9-]*)"  # an ID has at least one digit
     member = first(r"(?:member id|subscriber id|mbr id|participant id|\bid)\s*[:#]?\s*" + tok, t)
     auth = None
-    for label in (r"authorization #", r"auth #", r"authorization number(?: is)?", r"approval number", r"re: authorization", r"authorization"):
+    for label in (
+        r"authorization #",
+        r"auth #",
+        r"authorization number(?: is)?",
+        r"approval number",
+        r"re: authorization",
+        r"authorization",
+    ):
         auth = first(label + r"\s*[:#]?\s*" + tok, t)
         if auth and len(auth) >= 6:
             break
@@ -68,7 +75,9 @@ def read(text):
         "auth_number": auth if kind not in ("pended", "denial") else None,
         "extends_auth_number": auth if kind == "extension" else None,
         "start_date_as_printed": start if kind in ("approval", "partial") else None,
-        "end_date_as_printed": end if kind in ("approval", "partial") else (first(r"new end date is\s*" + DATE, t) if kind == "extension" else None),
+        "end_date_as_printed": end
+        if kind in ("approval", "partial")
+        else (first(r"new end date is\s*" + DATE, t) if kind == "extension" else None),
         "duration_days": None,
         "servicing_provider_npi": npi if kind in ("approval", "partial", "denial") else None,
         "respond_by_as_printed": first(r"by\s+" + DATE, t) if kind == "pended" else None,

@@ -20,7 +20,14 @@ if __name__ == "__main__":
         text = pytesseract.image_to_string(img, config="--psm 4")
         d = pytesseract.image_to_data(img, output_type=pytesseract.Output.DICT, config="--psm 4")
         words = [
-            [d["text"][i], d["left"][i], d["top"][i], d["width"][i], d["height"][i], d["block_num"][i] * 1000 + d["line_num"][i]]
+            [
+                d["text"][i],
+                d["left"][i],
+                d["top"][i],
+                d["width"][i],
+                d["height"][i],
+                d["block_num"][i] * 1000 + d["line_num"][i],
+            ]
             for i in range(len(d["text"]))
             if d["text"][i].strip()
         ]

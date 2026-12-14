@@ -92,6 +92,15 @@ def content(page_paths):
     blocks = []
     for i, p in enumerate(page_paths, 1):
         blocks.append({"type": "text", "text": f"Page {i} of {len(page_paths)}:"})
-        blocks.append({"type": "image", "source": {"type": "base64", "media_type": "image/png", "data": base64.standard_b64encode(p.read_bytes()).decode()}})
+        blocks.append(
+            {
+                "type": "image",
+                "source": {
+                    "type": "base64",
+                    "media_type": "image/png",
+                    "data": base64.standard_b64encode(p.read_bytes()).decode(),
+                },
+            }
+        )
     blocks.append({"type": "text", "text": "Read this letter and return the fields."})
     return blocks

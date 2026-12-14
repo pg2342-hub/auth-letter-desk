@@ -39,7 +39,11 @@ def main():
     spend = json.loads(spend_f.read_text()) if spend_f.exists() else {"batches": [], "total": 0.0}
     for n in range(1, args.runs + 1):
         f = ROOT / "runs" / f"run{n}.json"
-        rec = json.loads(f.read_text()) if f.exists() else {"model": K.MODEL, "effort": K.EFFORT, "answers": {}, "prompt_hash": {}}
+        rec = (
+            json.loads(f.read_text())
+            if f.exists()
+            else {"model": K.MODEL, "effort": K.EFFORT, "answers": {}, "prompt_hash": {}}
+        )
         send = []
         for d in docs:
             if only and d not in only:

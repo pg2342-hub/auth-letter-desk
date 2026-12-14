@@ -23,12 +23,23 @@ def evaluate(answers, ctx, T):
     for doc_id, t in T.items():
         ans = answers.get(doc_id)
         if not ans or "error" in ans:
-            per[doc_id] = {"outcome": "held", "wrong": ["no answer"], "checks": [["error", "No answer from the reader"]], "record": None}
+            per[doc_id] = {
+                "outcome": "held",
+                "wrong": ["no answer"],
+                "checks": [["error", "No answer from the reader"]],
+                "record": None,
+            }
             continue
         rec = core.to_record(ans)
         held = core.checks(rec, doc_id, ctx)
         wrong = core.score(rec, t)
-        per[doc_id] = {"outcome": core.outcome(wrong, held), "wrong": wrong, "checks": held, "record": rec, "fields_right": len(core.FIELDS) - len(wrong)}
+        per[doc_id] = {
+            "outcome": core.outcome(wrong, held),
+            "wrong": wrong,
+            "checks": held,
+            "record": rec,
+            "fields_right": len(core.FIELDS) - len(wrong),
+        }
     c = Counter(v["outcome"] for v in per.values())
     fields = sum(v.get("fields_right", 0) for v in per.values())
     exact = sum(1 for v in per.values() if v["record"] and not v["wrong"])
@@ -62,4 +73,9 @@ if __name__ == "__main__":
     released = {d: v["record"] for d, v in results[best]["letters"].items() if v["outcome"] != "held" and v["record"]}
     held = {d: v["checks"] for d, v in results[best]["letters"].items() if v["outcome"] == "held"}
     cal = core.calendar(released, ctx)
-    json.dump({"source": best, "as_of": core.C.AS_OF, "rows": cal, "held": held}, open(ROOT / "out" / "calendar.json", "w"), indent=1, sort_keys=True)
+    json.dump(
+        {"source": best, "as_of": core.C.AS_OF, "rows": cal, "held": held},
+        open(ROOT / "out" / "calendar.json", "w"),
+        indent=1,
+        sort_keys=True,
+    )

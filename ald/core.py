@@ -135,7 +135,8 @@ def to_record(ans):
         "start": start.isoformat() if start else None,
         "end": end.isoformat() if end else None,
         "provider_npi": clean_id(ans.get("servicing_provider_npi")),
-        "respond_by": (parse_date(ans.get("respond_by_as_printed")) or None) and parse_date(ans.get("respond_by_as_printed")).isoformat(),
+        "respond_by": (parse_date(ans.get("respond_by_as_printed")) or None)
+        and parse_date(ans.get("respond_by_as_printed")).isoformat(),
         "lines": lines,
         "confidence": ans.get("confidence", "high"),
         "evidence": ans.get("evidence") or {},
@@ -161,7 +162,14 @@ def checks(rec, doc_id, ctx):
     pt = ctx["roster"].get(rec["member_id"] or "")
     kind = rec["kind"]
     if not pt:
-        out.append(("member", f"Member ID {rec['member_id']} is not on the practice roster" if rec.get("member_id") else "No member ID found"))
+        out.append(
+            (
+                "member",
+                f"Member ID {rec['member_id']} is not on the practice roster"
+                if rec.get("member_id")
+                else "No member ID found",
+            )
+        )
     if rec["confidence"] == "low":
         out.append(("confidence", "The reader marked its own answer low confidence"))
     text = ctx["ocr_text"](doc_id)
@@ -176,7 +184,14 @@ def checks(rec, doc_id, ctx):
             out.append(("auth", "An approval with no authorization number"))
         s, e = (date.fromisoformat(x) if x else None for x in (rec["start"], rec["end"]))
         if not s or not e:
-            out.append(("dates", "No authorization period found" if not any(rec["dates_printed"]) else f"Dates did not parse: {', '.join(str(x) for x in rec['dates_printed'] if x)}"))
+            out.append(
+                (
+                    "dates",
+                    "No authorization period found"
+                    if not any(rec["dates_printed"])
+                    else f"Dates did not parse: {', '.join(str(x) for x in rec['dates_printed'] if x)}",
+                )
+            )
         elif e < s or (e - s).days > 366 or not (date(2026, 1, 1) <= s <= date(2028, 12, 31)):
             out.append(("dates", f"Implausible period {rec['start']} to {rec['end']}"))
         approved = [ln for ln in rec["lines"] if ln["decision"] == "approved"]
@@ -199,9 +214,21 @@ def checks(rec, doc_id, ctx):
                 elif pt and s and e and ln["per"] in C.PER:
                     req = ctx["requests"].get(pt["patient_id"], {}).get(ln["cpt"])
                     if req and ln["units"] > requested_units(req["requested"], ln["per"], s, e):
-                        out.append(("units", f"{ln['cpt']}: {ln['units']} units per {ln['per']} is more than the treatment plan asked for"))
+                        out.append(
+                            (
+                                "units",
+                                f"{ln['cpt']}: {ln['units']} units per {ln['per']} is more than the treatment plan asked for",
+                            )
+                        )
         if not npi_ok(rec["provider_npi"]):
-            out.append(("npi", f"Provider NPI {rec['provider_npi']} fails the NPI check digit" if rec.get("provider_npi") else "No provider NPI found"))
+            out.append(
+                (
+                    "npi",
+                    f"Provider NPI {rec['provider_npi']} fails the NPI check digit"
+                    if rec.get("provider_npi")
+                    else "No provider NPI found",
+                )
+            )
         elif rec["provider_npi"] not in ctx["npis"]:
             out.append(("npi", f"Provider NPI {rec['provider_npi']} is not this practice or one of its BCBAs"))
     elif kind == "extension":
@@ -226,7 +253,12 @@ FIELDS = ["kind", "member_id", "auth_number", "extends_auth", "start", "end", "p
 
 def line_key(lines):
     return sorted(
-        (str(ln["cpt"]), str(ln["decision"]), (ln["units"] or 0) if ln["decision"] == "approved" else 0, str(ln["per"]) if ln["decision"] == "approved" else "")
+        (
+            str(ln["cpt"]),
+            str(ln["decision"]),
+            (ln["units"] or 0) if ln["decision"] == "approved" else 0,
+            str(ln["per"]) if ln["decision"] == "approved" else "",
+        )
         for ln in lines
     )
 
@@ -273,7 +305,17 @@ def calendar(records, ctx):
             old = ctx["existing"].get(rec["extends_auth"])
             start, end = old["start"], rec["end"]
         else:
-            rows.append({"doc_id": doc_id, "patient_id": pt["patient_id"], "name": f"{pt['first']} {pt['last']}", "site": pt["site"], "payer": payer, "kind": rec["kind"], "respond_by": rec.get("respond_by")})
+            rows.append(
+                {
+                    "doc_id": doc_id,
+                    "patient_id": pt["patient_id"],
+                    "name": f"{pt['first']} {pt['last']}",
+                    "site": pt["site"],
+                    "payer": payer,
+                    "kind": rec["kind"],
+                    "respond_by": rec.get("respond_by"),
+                }
+            )
             continue
         due = (date.fromisoformat(end) - timedelta(days=lead)).isoformat()
         over = []
@@ -285,12 +327,34 @@ def calendar(records, ctx):
                     over.append({"cpt": ln["cpt"], "scheduled_h_wk": req["scheduled"], "approved_h_wk": 0.0})
                 continue
             weeks = math.ceil(((e - s).days + 1) / 7)
-            per_week = {"week": ln["units"] / 4, "month": ln["units"] / 4 * 12 / 52, "period": ln["units"] / 4 / weeks}[ln["per"]]
+            per_week = {"week": ln["units"] / 4, "month": ln["units"] / 4 * 12 / 52, "period": ln["units"] / 4 / weeks}[
+                ln["per"]
+            ]
             if req["scheduled"] > per_week + 0.05:
                 over.append({"cpt": ln["cpt"], "scheduled_h_wk": req["scheduled"], "approved_h_wk": round(per_week, 2)})
-        rows.append({"doc_id": doc_id, "patient_id": pt["patient_id"], "name": f"{pt['first']} {pt['last']}", "site": pt["site"], "payer": payer, "kind": rec["kind"], "auth_number": rec["auth_number"], "start": start, "end": end, "reauth_due": due, "over_schedule": over})
+        rows.append(
+            {
+                "doc_id": doc_id,
+                "patient_id": pt["patient_id"],
+                "name": f"{pt['first']} {pt['last']}",
+                "site": pt["site"],
+                "payer": payer,
+                "kind": rec["kind"],
+                "auth_number": rec["auth_number"],
+                "start": start,
+                "end": end,
+                "reauth_due": due,
+                "over_schedule": over,
+            }
+        )
     return rows
 
 
 def context():
-    return {"roster": roster(), "requests": requests(), "existing": existing_auths(), "npis": practice_npis(), "ocr_text": ocr_text}
+    return {
+        "roster": roster(),
+        "requests": requests(),
+        "existing": existing_auths(),
+        "npis": practice_npis(),
+        "ocr_text": ocr_text,
+    }
