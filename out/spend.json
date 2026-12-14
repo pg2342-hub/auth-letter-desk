@@ -1,0 +1,17 @@
+{
+ "batches": [
+  {
+   "run": 1,
+   "letters": 40,
+   "usage": {
+    "input_tokens": 134293,
+    "output_tokens": 22438,
+    "cache_read_input_tokens": 92547,
+    "cache_creation_input_tokens": 2373
+   },
+   "cost": 0.5082,
+   "label": "dev pass 1"
+  }
+ ],
+ "total": 0.5082
+}
