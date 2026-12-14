@@ -1,0 +1,298 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Auth letter desk</title>
+<meta name="description" content="Reads ABA prior authorization letters into records, checks each in code, and keeps the reauthorization calendar.">
+<!-- Run scripts/demo_chrome.py on this file after writing it: it adds the shared kit stylesheet, the header and the footer. -->
+<style>
+
+/* Shared demo layout, copied from the approved pilots. Keep it; add page-specific rules below it. */
+
+.head{padding:8px 0 0}
+.head h1{margin:40px 0 14px}
+.head .lead{max-width:38em}
+/* verdict: the same 25 cases under the same gate, one square per case */
+.verdict{margin:36px 0 0;border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.vhead{display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:8px 24px;padding:18px 24px;border-bottom:1px solid var(--rule)}
+.vhead h2{all:unset;font:300 22px/1.2 var(--serif)}
+.vhead p{margin:0;color:var(--ink-2);font-size:15px}
+.vhead p b{color:var(--ink)}
+.vrow,.arow{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 7.5em 5.5em;align-items:center;gap:20px;padding:22px 24px}
+.vrow+.vrow{border-top:1px solid var(--rule-soft)}
+.vwho b,.awho b{display:block;font:300 20px/1.2 var(--serif)}
+.vwho span,.awho span{display:block;color:var(--ink-2);font-size:14px;line-height:1.4;margin-top:4px}
+.strip{display:grid;grid-template-columns:repeat(25,minmax(0,1fr));gap:4px}
+.cell{display:block;aspect-ratio:1;border-radius:4px;border:1.5px solid transparent;transition:transform .2s var(--ease),box-shadow .2s}
+.cell.pass{background:var(--green)}
+.cell.fail{background:var(--paper);border-color:var(--ink)}
+.cell.crit{background:var(--ink)}
+.cell:hover,.cell:focus-visible,.cell.lit{transform:translateY(-3px);box-shadow:0 6px 12px -6px rgb(27 26 23/.5)}
+.vscore b{font:300 44px/1 var(--serif)}
+.vscore span{display:block;color:var(--ink-2);font-size:13px;line-height:1.35;margin-top:4px}
+.gate{justify-self:end;display:inline-flex;align-items:center;justify-content:center;min-height:32px;padding:0 14px;border-radius:999px;font:500 13px/1 var(--mono);letter-spacing:.06em}
+.gate.go{background:var(--green-wash);color:var(--green)}
+.gate.nogo{background:var(--ink);color:var(--paper)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;padding:14px 24px;border-top:1px solid var(--rule);color:var(--ink-2);font-size:13px}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.legend i{width:12px;height:12px;border-radius:3px;border:1.5px solid transparent}
+.legend .pass{background:var(--green)}.legend .fail{border-color:var(--ink)}.legend .crit{background:var(--ink)}
+/* page body: content and a side column */
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}
+.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}
+.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.point{font-size:17px;max-width:40em;margin:0}
+.point b{font-weight:500}
+.seg{display:flex;width:fit-content;max-width:100%;flex-wrap:wrap;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;margin:0 0 16px;background:#f7f7f5}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button span{font-weight:400;opacity:.8}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.n{font-family:var(--mono);font-size:13px}
+.tag{font:400 12px/1 var(--mono);border:1px solid var(--rule);border-radius:999px;padding:4px 8px;white-space:nowrap}
+.tx{max-width:340px}.ch{font-size:13px;color:var(--ink-2);margin-top:4px}
+.v{white-space:nowrap;font-weight:500}
+.v.ok{color:var(--green)}
+.v.bad{white-space:normal;color:var(--ink)}
+.v.bad.crit::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;background:var(--ink);margin-right:6px;vertical-align:1px}
+.why{font-weight:400;font-size:13px;color:var(--ink-2);margin-top:4px;max-width:240px}
+#cases tr.lit td{background:var(--green-wash)}
+#cases tr{scroll-margin-top:24px}
+.abl{border:1px solid var(--rule);border-radius:16px;background:#f7f7f5;overflow:hidden}
+.arow{grid-template-columns:minmax(0,13em) minmax(0,1fr) 6.5em}
+.arow+.arow{border-top:1px solid var(--rule-soft)}
+.ascore{font:400 15px/1 var(--sans);color:var(--ink-2)}
+.ascore b{font:300 30px/1 var(--serif);color:var(--ink)}
+.ascore span{display:block;font-size:13px;margin-top:4px}
+.note{color:var(--ink-2);font-size:15px;max-width:44em;margin-top:14px}
+.rule{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.rule div{border:1px solid var(--rule);border-radius:16px;padding:20px 22px;background:#f7f7f5}
+.rule div:last-child{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.rule h3{margin:0 0 6px;font:300 22px/1.2 var(--serif)}
+.rule p{margin:0 0 10px;font-size:15px;opacity:.85}
+.rule ul{margin:0;font-size:15px}
+.rule div:last-child li::marker{color:rgb(244 242 236/.6)}
+.sev{font:500 12px/1 var(--mono);padding:4px 8px;border-radius:999px;border:1px solid var(--rule)}
+.sev-critical{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.sev-low{color:var(--ink-2)}
+@media (max-width:1000px){
+ .layout{grid-template-columns:minmax(0,1fr);gap:0}
+ .side{position:static;margin-top:48px;order:2}
+ .vrow{grid-template-columns:minmax(0,1fr) auto;gap:14px 16px}
+ .vrow .strip{grid-column:1/-1;grid-row:2}
+ .vscore{grid-row:3}.vrow .gate{grid-row:3}
+ .arow{grid-template-columns:minmax(0,1fr) auto;gap:12px 16px}
+ .arow .strip{grid-column:1/-1;grid-row:2}
+ .ascore{grid-column:2;grid-row:1}
+ .rule{grid-template-columns:1fr}
+}
+@media (max-width:640px){.vrow,.arow{padding:18px}.vhead{padding:16px 18px}.strip{gap:3px}.tx{max-width:none}}
+@media (prefers-reduced-motion:reduce){.cell{transition:none}}
+
+
+/* ---- auth letter desk ---- */
+@media (min-width:1001px){.verdict .vrow{grid-template-columns:minmax(0,11em) minmax(0,1fr) 10em 5.5em}}
+.strip.s40{grid-template-columns:repeat(20,minmax(0,1fr));gap:3px;align-items:start}
+.strip.s40 .cell{border-radius:3px;padding:0;margin:0;min-width:0;width:100%;height:auto;font-size:0;line-height:0;min-height:0;aspect-ratio:1/1;cursor:pointer;appearance:none}
+.gate.hold{background:var(--paper);color:var(--ink);border:1.5px solid var(--ink)}
+.desk{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;margin:28px 0 0}
+.pane{border:1px solid var(--rule);border-radius:16px;background:#fff;min-width:0}
+.viewer{padding:14px;background:#f7f7f5}
+.vbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px}
+.vbar .seg{margin:0 0 12px}
+.vbar .n{font:400 13px/1 var(--mono);color:var(--ink-2);margin-bottom:12px}
+.paper{max-height:760px;overflow:auto;border-radius:8px;border:1px solid var(--rule-soft);background:#fff}
+.sheet{position:relative;line-height:0}
+.sheet img{width:100%;height:auto;display:block}
+.mark{position:absolute;border-radius:3px;background:rgb(255 214 64/.28);outline:1.5px solid rgb(214 160 0/.55);transition:background .15s,outline-color .15s}
+.mark.on{background:rgb(255 196 0/.55);outline:2px solid var(--ink)}
+.rec{padding:20px 22px;font-size:15px}
+.rhead{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:14px}
+.rhead b{display:block;font:300 20px/1.2 var(--serif)}
+.rhead span:not(.gate){display:block;color:var(--ink-2);font-size:14px;margin-top:3px}
+.kv,.lines{width:100%;border-collapse:collapse;margin:0 0 14px}
+.kv th{width:38%;text-align:left;font-weight:500;color:var(--ink-2);padding:6px 8px 6px 0;border-bottom:1px solid var(--rule-soft);vertical-align:top}
+.kv td{padding:6px 0;border-bottom:1px solid var(--rule-soft);font-family:var(--mono);font-size:14px;word-break:break-word}
+.kv tr:hover th,.lines tr:hover td{color:var(--ink)}
+.lines th{text-align:left;font-weight:500;color:var(--ink-2);font-size:13px;padding:6px 6px 6px 0;border-bottom:1px solid var(--rule)}
+.lines td{padding:6px 6px 6px 0;border-bottom:1px solid var(--rule-soft)}
+td.bad{background:rgb(27 26 23/.06);box-shadow:inset 3px 0 0 var(--ink);padding-left:8px}
+.rec h3{font:500 13px/1.3 var(--sans);margin:16px 0 6px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:6px;font-size:14px}
+.checks .tag{margin-right:4px}
+.flag{font-size:14px;border-left:3px solid var(--ink);padding:2px 0 2px 10px;margin:0 0 12px}
+.ok{color:var(--ink-2);font-size:14px;margin:0}
+.cmp{font-size:14px;color:var(--ink-2);margin:14px 0 0;padding-top:12px;border-top:1px solid var(--rule-soft)}
+.cmp b{color:var(--ink);font-weight:500}
+.dim{color:var(--ink-2);font-style:italic;font-family:var(--sans)}
+.pn{display:flex;gap:8px;margin-top:16px}
+.pn button{min-height:36px;padding:0 14px;border:1px solid var(--rule);border-radius:999px;background:#fff;font:500 14px/1 var(--sans);cursor:pointer}
+.pn button:hover{border-color:var(--ink)}
+.calwrap{margin:8px 0 0;overflow-x:auto}
+.cal{width:100%;min-width:620px;height:auto;font-family:var(--sans)}
+.cal .grid{stroke:var(--rule-soft);stroke-width:1}
+.cal .ax{font-size:11px;fill:var(--ink-2)}
+.cal .ax.b{fill:var(--ink);font-weight:500}
+.cal .asof{stroke:var(--ink);stroke-width:1.5;stroke-dasharray:3 3}
+.cal .nm{font-size:12px;fill:var(--ink)}
+.cal .bar{fill:var(--green)}
+.cal .bar.over{fill:var(--ink)}
+.cal .due{stroke:#c0392b;stroke-width:2.5}
+.cal .pend{fill:var(--paper);stroke:var(--ink);stroke-width:1.5}
+.cal .crow{cursor:pointer}
+.cal .crow:hover .nm,.cal .crow:focus .nm{text-decoration:underline}
+.calkey{display:flex;flex-wrap:wrap;gap:6px 18px;margin:10px 0 0;font-size:13px;color:var(--ink-2)}
+.calkey .k{display:inline-block;width:14px;height:10px;border-radius:2px;margin-right:6px;vertical-align:0}
+.calkey .k.bar{background:var(--green)}.calkey .k.bar.over{background:var(--ink)}
+.calkey .k.due{width:3px;height:12px;background:#c0392b;border-radius:0}
+.calkey .k.pend{width:10px;height:10px;border-radius:50%;border:1.5px solid var(--ink)}
+.seg button span{opacity:.7;font-variant-numeric:tabular-nums}
+.play{display:grid;gap:10px;padding-left:1.2em}
+.play b{font-weight:500}
+.play .ch{display:block}
+.how{display:grid;gap:8px}
+@media (max-width:900px){.desk{grid-template-columns:1fr}.paper{max-height:520px}@media (min-width:1001px){.verdict .vrow{grid-template-columns:minmax(0,11em) minmax(0,1fr) 10em 5.5em}}
+.strip.s40{grid-template-columns:repeat(20,minmax(0,1fr))}}
+</style></head><body><main>
+
+<div class="head">
+<h1>Auth letter desk</h1>
+<p class="lead">Reads the prior authorization letters that payers fax to an ABA practice, turns each one into an authorization record, checks it in code against the practice's own data, and keeps the reauthorization calendar. A letter a check cannot confirm goes to a person instead of the calendar.</p>
+</div>
+
+<section class="verdict" aria-labelledby="verdict-h">
+  <div class="vhead"><h2 id="verdict-h">Same 40 letters, same checks</h2><p>Gate: <b>no wrong record reaches the calendar</b></p></div>
+  <div id="rows"></div>
+  <div class="legend"><span><i class="pass"></i>Right, straight to the calendar</span><span><i class="fail"></i>Held for a person</span><span><i class="crit"></i>Wrong and passed every check</span><span>Each square is one letter. Select one to open it below.</span></div>
+</section>
+
+<section class="desk" aria-label="Letter workspace">
+  <div class="pane viewer">
+    <div class="vbar"><div class="seg" role="radiogroup" aria-label="Page" id="pagetabs"></div><span class="n" id="scanlvl"></span></div>
+    <div class="paper" id="paper"></div>
+  </div>
+  <div class="pane rec" id="rec"></div>
+</section>
+
+<div class="layout">
+<div class="content">
+  <h2 id="calendar">The reauthorization calendar</h2>
+  <p class="point">Every record that passed its checks lands here: the authorization period, the day the reauthorization request is due (each payer's lead time is a setting), and every child whose schedule books more hours than the payer approved. A cut on a partial approval rarely makes it back into the schedule, and those hours go unpaid.</p>
+  <div class="seg" role="radiogroup" aria-label="Show" id="calfilter"></div>
+  <div id="calwrap" class="calwrap"></div>
+  <p class="note" id="calnote"></p>
+
+  <h2 id="queue">What a person sees</h2>
+  <p class="point" id="queuelead"></p>
+  <div class="scroll"><table class="t" id="held"><thead><tr><th>Letter</th><th>Child</th><th>Why it was held</th><th>Reader was</th></tr></thead><tbody></tbody></table></div>
+
+  <h2 id="playbook">Playbook rules from the test runs</h2>
+  <p class="point">Each rule came from a letter the desk got wrong while it was being built. They live in the prompt or in the checks, so the next person who onboards a payer starts with them.</p>
+  <ol class="play" id="play"></ol>
+
+  <h2 id="how">How it works</h2>
+  <ol class="how">
+    <li><b>Read.</b> Claude gets the page images of one letter and returns what is printed: letter type, member ID, authorization number, dates as printed, servicing NPI, and each service with its approved amount, its unit and its limit period. Every answer carries the exact words it came from.</li>
+    <li><b>Convert in code.</b> Dates are parsed, hours become 15-minute units, and "180 days beginning" becomes an end date. The model never does arithmetic that ends up on the calendar.</li>
+    <li><b>Check in code.</b> The member is on the roster; the NPI passes its check digit and belongs to the practice; codes are ABA codes; no service is approved above what the treatment plan asked for; an extension points at an authorization on file; a pended letter carries no approvals; the quoted words are on the page. Any failure holds the letter for a person.</li>
+    <li><b>Calendar.</b> Released records become authorization rows with a reauth-due date and a schedule comparison.</li>
+  </ol>
+</div>
+
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#verdict-h">Results</a><a href="#calendar">Reauth calendar</a><a href="#queue">What a person sees</a><a href="#playbook">Playbook rules</a><a href="#how">How it works</a></nav>
+  <div><h3>Data</h3><p>All 40 letters, the six payers, the practice, its 40 children and every ID are invented, so no real health information is used. The layouts follow common payer letter styles: tables with requested and approved columns, prose notices, two-page letters, dense authorization forms, fax covers. The ABA codes (CPT 97151 to 97158, 15-minute units) are real. Pages were printed and then degraded: 14 clean, 14 scanned, 12 faxed.</p></div>
+  <div><h3>Run it yourself</h3><p>Python 3.12 and Tesseract. Claude calls go through the Message Batches API; recorded answers are in runs/.</p><pre>python scripts/generate.py
+python scripts/letters.py
+python scripts/render.py
+python scripts/ocr.py
+python scripts/read.py --runs 3
+python scripts/assemble.py</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/auth-letter-desk">Code on GitHub</a></div>
+</aside>
+</div>
+</main>
+<script>
+const D=/*DATA*/null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const NAMES={baseline:['Tesseract and rules','Text from Tesseract, read with regular expressions'],run1:['Claude, run 1','Page images, read by Claude; code converts and checks'],run2:['Claude, run 2','Same letters, same prompt'],run3:['Claude, run 3','Same letters, same prompt']};
+const OUT={right:'pass',held:'fail',silent:'crit'};
+const fmt=iso=>{if(!iso)return '';const [y,m,d]=iso.split('-');return `${['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][+m-1]} ${+d}, ${y}`};
+let cur=D.letters.find(l=>l.readers[D.main].outcome!=='right'&&l.scan==='fax')||D.letters[0], page=0, edits={};
+
+function rows(){
+ const order=['baseline',...D.runs];
+ $('#rows').innerHTML=order.map(k=>{const s=D.readers[k];const go=s.silent===0;
+  return `<div class="vrow"><div class="vwho"><b>${esc(NAMES[k][0])}</b><span>${esc(NAMES[k][1])}</span></div>
+  <div class="strip s40" role="group" aria-label="${esc(NAMES[k][0])}: every letter">${D.letters.map(l=>{const o=l.readers[k].outcome;return `<button type="button" class="cell ${OUT[o]}" data-id="${l.id}" aria-label="${l.id} ${o}"></button>`}).join('')}</div>
+  <div class="vscore"><b>${s.right}</b><span>of 40 right and straight to the calendar. ${s.held} held, ${s.silent} wrong released.</span></div>
+  <span class="gate ${go?'go':'nogo'}">${go?'GO':'NO-GO'}</span></div>`}).join('');
+ document.querySelectorAll('#rows .cell').forEach(c=>c.addEventListener('click',()=>{open(c.dataset.id);document.querySelector('.desk').scrollIntoView({behavior:'smooth',block:'start'})}));
+}
+function open(id){cur=D.letters.find(l=>l.id===id);page=0;render();}
+function render(){
+ document.querySelectorAll('#rows .cell').forEach(c=>c.classList.toggle('lit',c.dataset.id===cur.id));
+ $('#pagetabs').innerHTML=cur.pages.map((p,i)=>`<button type="button" role="radio" aria-checked="${i===page}" data-p="${i}">Page ${i+1}</button>`).join('');
+ document.querySelectorAll('#pagetabs button').forEach(b=>b.addEventListener('click',()=>{page=+b.dataset.p;render()}));
+ $('#scanlvl').textContent=`${cur.id} · ${cur.scan}`;
+ const marks=cur.marks.filter(m=>m.page===page);
+ $('#paper').innerHTML=`<div class="sheet"><img src="pages/${cur.pages[page]}" alt="${esc(cur.payer)} letter ${cur.id}, page ${page+1}" width="1224" height="1584">${marks.map(m=>`<span class="mark" data-f="${esc(m.field)}" style="left:${m.box[0]/12.24-0.4}%;top:${m.box[1]/15.84-0.3}%;width:${m.box[2]/12.24+0.8}%;height:${m.box[3]/15.84+0.6}%"></span>`).join('')}</div>`;
+ const R=cur.record, rd=cur.readers[D.main];
+ const st={right:['To the calendar','go'],held:['Held for a person','hold'],silent:['Wrong, released','nogo']}[rd.outcome];
+ const f=(label,key,val)=>`<tr data-f="${key}"><th>${label}</th><td class="${rd.wrong.includes(key)?'bad':''}">${esc(val)||'<span class="dim">not printed</span>'}</td></tr>`;
+ let html=`<div class="rhead"><div><b>${esc(cur.payer)}</b><span>${esc(cur.child)} · ${esc(cur.site)}</span></div><span class="gate ${st[1]}">${st[0]}</span></div>`;
+ if(!R){html+=`<p class="note">No answer for this letter.</p>`}else{
+ html+=`<table class="kv">${f('Letter type','kind',R.kind)}${f('Member ID','member_id',R.member_id)}${f('Authorization','auth_number',R.auth_number)}${R.extends_auth?f('Extends','extends_auth',R.extends_auth):''}${f('Starts','start',fmt(R.start))}${f('Ends','end',fmt(edits[cur.id]?.end||R.end))}${f('Servicing NPI','provider_npi',R.provider_npi)}${R.respond_by?f('Respond by','respond_by',fmt(R.respond_by)):''}</table>`;
+ if(R.lines.length){html+=`<table class="lines"><thead><tr><th>Code</th><th>Decision</th><th>Units</th><th>Per</th></tr></thead><tbody>${R.lines.map(l=>`<tr data-f="${l.cpt}"><td class="n">${esc(l.cpt)}</td><td>${l.decision}</td><td class="n">${l.decision==='approved'?(l.units??'').toLocaleString():'0'}</td><td>${l.decision==='approved'?l.per:''}</td></tr>`).join('')}</tbody></table>`;}
+ if(rd.wrong.includes('lines'))html+=`<p class="flag">At least one service line differs from the letter.</p>`;}
+ html+=`<h3>Checks</h3>`+(rd.checks.length?`<ul class="checks">${rd.checks.map(c=>`<li><span class="tag">${esc(c[0])}</span> ${esc(c[1])}</li>`).join('')}</ul>`:`<p class="ok">All checks passed.</p>`);
+ const b=cur.readers.baseline;html+=`<p class="cmp">Tesseract and rules on this letter: <b>${{right:'right',held:'held',silent:'wrong and released'}[b.outcome]}</b>${b.wrong.length?` (wrong: ${b.wrong.map(esc).join(', ')})`:''}.</p>`;
+ html+=`<div class="pn"><button type="button" id="prev">Previous letter</button><button type="button" id="next">Next letter</button></div>`;
+ $('#rec').innerHTML=html;
+ const i=D.letters.indexOf(cur);$('#prev').onclick=()=>open(D.letters[(i+39)%40].id);$('#next').onclick=()=>open(D.letters[(i+1)%40].id);
+ document.querySelectorAll('#rec [data-f]').forEach(r=>{r.addEventListener('mouseenter',()=>lit(r.dataset.f,true));r.addEventListener('mouseleave',()=>lit(r.dataset.f,false));});
+}
+const FMAP={member_id:'member_id',auth_number:'auth_number',start:'dates',end:'dates',provider_npi:'provider_npi'};
+function lit(f,on){const k=FMAP[f]||f;document.querySelectorAll('.mark').forEach(m=>m.classList.toggle('on',on&&m.dataset.f===k));}
+
+// ---------------------------------------------------------------- calendar
+let cfilter='all';
+function calendar(){
+ const rows=D.calendar.rows, asOf=new Date(D.as_of);
+ const due45=r=>r.reauth_due&&(new Date(r.reauth_due)-asOf)/864e5<=45;
+ const over=r=>r.over_schedule&&r.over_schedule.length;
+ const pend=r=>r.kind==='pended'||r.kind==='denial';
+ const F={all:['All',()=>true],due:['Reauth due in 45 days',due45],over:['Scheduled above approval',over],pend:['Pended or denied',pend]};
+ $('#calfilter').innerHTML=Object.entries(F).map(([k,[n,fn]])=>`<button type="button" role="radio" aria-checked="${k===cfilter}" data-k="${k}">${n}&nbsp; <span>${rows.filter(fn).length}</span></button>`).join('');
+ document.querySelectorAll('#calfilter button').forEach(b=>b.addEventListener('click',()=>{cfilter=b.dataset.k;calendar()}));
+ const show=rows.filter(F[cfilter][1]).sort((a,b)=>(a.reauth_due||a.respond_by||'9').localeCompare(b.reauth_due||b.respond_by||'9'));
+ const t0=new Date('2026-06-01'),t1=new Date('2027-10-01'),W=760,L=170,RW=W-L-10,rh=26,top=30;
+ const x=d=>L+RW*((new Date(d)-t0)/(t1-t0));
+ const H=top+show.length*rh+10;const HV=H+14;
+ let s=`<svg viewBox="0 0 ${W} ${HV}" class="cal" role="img" aria-label="Authorization periods and reauthorization due dates">`;
+ for(let m=0;m<=16;m++){const d=new Date(2026,5+m,1);const xx=x(d);s+=`<line x1="${xx}" y1="${top-6}" x2="${xx}" y2="${H-6}" class="grid"/>`;if(m%2===0)s+=`<text x="${xx+2}" y="${top-12}" class="ax">${d.toLocaleString('en-US',{month:'short'})} ${String(d.getFullYear()).slice(2)}</text>`;}
+ const xa=x(asOf);s+=`<line x1="${xa}" y1="${top-18}" x2="${xa}" y2="${H-4}" class="asof"/><text x="${xa+4}" y="${H+8}" class="ax b">Today, ${fmt(D.as_of)}</text>`;
+ show.forEach((r,i)=>{const y=top+i*rh;
+  s+=`<g class="crow" data-id="${r.doc_id}" tabindex="0"><text x="0" y="${y+16}" class="nm">${esc(r.name)}</text>`;
+  if(r.start){const e=edits[r.doc_id]?.end||r.end;s+=`<rect x="${x(r.start)}" y="${y+5}" width="${Math.max(2,x(e)-x(r.start))}" height="14" rx="3" class="bar ${over(r)?'over':''}"/>`;
+   const due=r.reauth_due;s+=`<line x1="${x(due)}" y1="${y+2}" x2="${x(due)}" y2="${y+22}" class="due"/>`;}
+  else if(r.respond_by){s+=`<circle cx="${x(r.respond_by)}" cy="${y+12}" r="5" class="pend"/><text x="${x(r.respond_by)+9}" y="${y+16}" class="ax">${r.kind==='pended'?'info due':'denied'}</text>`}
+  else{s+=`<text x="${L}" y="${y+16}" class="ax">${r.kind}</text>`}
+  s+=`</g>`;});
+ s+=`</svg>`;
+ $('#calwrap').innerHTML=s+`<div class="calkey"><span><i class="k bar"></i>Authorized period</span><span><i class="k bar over"></i>Schedule books more than approved</span><span><i class="k due"></i>Reauth request due</span><span><i class="k pend"></i>Information due on a pended request</span></div>`;
+ document.querySelectorAll('.crow').forEach(g=>g.addEventListener('click',()=>{open(g.dataset.id);document.querySelector('.desk').scrollIntoView({behavior:'smooth'})}));
+ const o=rows.filter(over), hrs=o.reduce((a,r)=>a+r.over_schedule.reduce((b,v)=>b+(v.scheduled_h_wk-v.approved_h_wk),0),0);
+ $('#calnote').innerHTML=`${rows.filter(due45).length} reauthorization requests are due in the next 45 days. ${o.length} children are scheduled above what their payer approved, ${hrs.toFixed(1)} hours a week in all. Select a row to open its letter.`;
+}
+function queue(){
+ const held=D.letters.filter(l=>l.readers[D.main].outcome==='held');
+ const right=held.filter(l=>!l.readers[D.main].wrong.length).length;
+ $('#queuelead').textContent=`${held.length} of 40 letters were held. In ${right} of them the reading was right and a check could not confirm it, mostly quoted words that Tesseract could not find on a faxed page; the other ${held.length-right} had a real misread that a check caught. A person confirms each against the page in a minute or two.`;
+ $('#held tbody').innerHTML=held.map(l=>`<tr><td class="n"><a href="#" data-id="${l.id}">${l.id}</a></td><td>${esc(l.child)}<div class="ch">${esc(l.payer)}, ${l.scan}</div></td><td>${l.readers[D.main].checks.map(c=>esc(c[1])).join('<br>')}</td><td>${l.readers[D.main].wrong.length?'wrong on '+l.readers[D.main].wrong.map(esc).join(', '):'right'}</td></tr>`).join('');
+ document.querySelectorAll('#held a').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();open(a.dataset.id);document.querySelector('.desk').scrollIntoView({behavior:'smooth'})}));
+}
+function play(){ $('#play').innerHTML=D.playbook.map(p=>`<li><b>${esc(p.rule)}</b> <span class="ch">${esc(p.from)}</span></li>`).join('')||'<li>None yet.</li>'; }
+rows();render();calendar();queue();play();
+</script></body></html>

@@ -10,7 +10,7 @@
   "L04": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -18,7 +18,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "units",
@@ -26,13 +26,13 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L05": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -40,17 +40,17 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L07": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -58,7 +58,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -66,13 +66,13 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L09": [
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -82,7 +82,7 @@
   "L10": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -90,7 +90,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -98,13 +98,13 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L11": [
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "units",
@@ -114,7 +114,7 @@
   "L12": [
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -124,7 +124,7 @@
   "L13": [
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "units",
@@ -134,7 +134,7 @@
   "L17": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -142,17 +142,17 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L21": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -160,7 +160,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -168,7 +168,7 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L23": [
@@ -178,17 +178,17 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L24": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -196,17 +196,17 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L26": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -214,7 +214,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -222,19 +222,19 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L27": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ]
   ],
   "L30": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -242,7 +242,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -250,13 +250,13 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L34": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -264,7 +264,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -272,13 +272,13 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L35": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -286,23 +286,23 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L36": [
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ]
   ],
   "L37": [
    [
     "member",
-    "Member ID None is not on the practice roster"
+    "No member ID found"
    ],
    [
     "auth",
@@ -310,7 +310,7 @@
    ],
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ],
    [
     "lines",
@@ -318,13 +318,13 @@
    ],
    [
     "npi",
-    "Provider NPI None fails the NPI check digit"
+    "No provider NPI found"
    ]
   ],
   "L38": [
    [
     "dates",
-    "Dates did not parse: [None, None]"
+    "No authorization period found"
    ]
   ]
  },

@@ -161,7 +161,7 @@ def checks(rec, doc_id, ctx):
     pt = ctx["roster"].get(rec["member_id"] or "")
     kind = rec["kind"]
     if not pt:
-        out.append(("member", f"Member ID {rec['member_id']} is not on the practice roster"))
+        out.append(("member", f"Member ID {rec['member_id']} is not on the practice roster" if rec.get("member_id") else "No member ID found"))
     if rec["confidence"] == "low":
         out.append(("confidence", "The reader marked its own answer low confidence"))
     text = ctx["ocr_text"](doc_id)
@@ -176,7 +176,7 @@ def checks(rec, doc_id, ctx):
             out.append(("auth", "An approval with no authorization number"))
         s, e = (date.fromisoformat(x) if x else None for x in (rec["start"], rec["end"]))
         if not s or not e:
-            out.append(("dates", f"Dates did not parse: {rec['dates_printed']}"))
+            out.append(("dates", "No authorization period found" if not any(rec["dates_printed"]) else f"Dates did not parse: {', '.join(str(x) for x in rec['dates_printed'] if x)}"))
         elif e < s or (e - s).days > 366 or not (date(2026, 1, 1) <= s <= date(2028, 12, 31)):
             out.append(("dates", f"Implausible period {rec['start']} to {rec['end']}"))
         approved = [ln for ln in rec["lines"] if ln["decision"] == "approved"]
@@ -201,7 +201,7 @@ def checks(rec, doc_id, ctx):
                     if req and ln["units"] > requested_units(req["requested"], ln["per"], s, e):
                         out.append(("units", f"{ln['cpt']}: {ln['units']} units per {ln['per']} is more than the treatment plan asked for"))
         if not npi_ok(rec["provider_npi"]):
-            out.append(("npi", f"Provider NPI {rec['provider_npi']} fails the NPI check digit"))
+            out.append(("npi", f"Provider NPI {rec['provider_npi']} fails the NPI check digit" if rec.get("provider_npi") else "No provider NPI found"))
         elif rec["provider_npi"] not in ctx["npis"]:
             out.append(("npi", f"Provider NPI {rec['provider_npi']} is not this practice or one of its BCBAs"))
     elif kind == "extension":

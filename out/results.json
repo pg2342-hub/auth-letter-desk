@@ -154,7 +154,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -162,7 +162,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "units",
@@ -170,7 +170,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 2,
@@ -214,7 +214,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -222,11 +222,11 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -314,7 +314,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -322,7 +322,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -330,7 +330,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -412,7 +412,7 @@
     "checks": [
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -448,7 +448,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -456,7 +456,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -464,7 +464,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 2,
@@ -500,7 +500,7 @@
     "checks": [
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "units",
@@ -558,7 +558,7 @@
     "checks": [
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -594,7 +594,7 @@
     "checks": [
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "units",
@@ -787,7 +787,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -795,11 +795,11 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -977,7 +977,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -985,7 +985,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -993,7 +993,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 2,
@@ -1078,11 +1078,11 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 5,
@@ -1137,7 +1137,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -1145,11 +1145,11 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -1239,7 +1239,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -1247,7 +1247,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -1255,7 +1255,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 2,
@@ -1291,7 +1291,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ]
     ],
     "fields_right": 8,
@@ -1411,7 +1411,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -1419,7 +1419,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -1427,7 +1427,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -1531,7 +1531,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -1539,7 +1539,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -1547,7 +1547,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -1582,7 +1582,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -1590,11 +1590,11 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -1637,7 +1637,7 @@
     "checks": [
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ]
     ],
     "fields_right": 6,
@@ -1691,7 +1691,7 @@
     "checks": [
      [
       "member",
-      "Member ID None is not on the practice roster"
+      "No member ID found"
      ],
      [
       "auth",
@@ -1699,7 +1699,7 @@
      ],
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ],
      [
       "lines",
@@ -1707,7 +1707,7 @@
      ],
      [
       "npi",
-      "Provider NPI None fails the NPI check digit"
+      "No provider NPI found"
      ]
     ],
     "fields_right": 3,
@@ -1742,7 +1742,7 @@
     "checks": [
      [
       "dates",
-      "Dates did not parse: [None, None]"
+      "No authorization period found"
      ]
     ],
     "fields_right": 6,
